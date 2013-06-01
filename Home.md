@@ -26,14 +26,15 @@ If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scal
 The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
 
 Sample layout:
-+-- honeymoon
-|-- hotel.png
-|-- video-from-plane.webm
-|-- video-from-ski.mp4
-+-- pwg_representative
-| +-- video-from-plane.jpg
-+-- thumbnail
-+-- TN-video-from-ski.png
+
+    +-- honeymoon
+    |-- hotel.png
+    |-- video-from-plane.webm
+    |-- video-from-ski.mp4
+    +-- pwg_representative
+    | +-- video-from-plane.jpg
+    +-- thumbnail
+    +-- TN-video-from-ski.png
 
 ## Independent note from the plugin or Piwigo:
 
@@ -43,20 +44,20 @@ Firefox will NOT play some video (Ogg and Webm) if the mime-type is wrong.
 
 Place these lines in your .htaccess file (in Piwigo root directory) to send the correct mime-types to browsers
 
-> AddType video/ogg .ogv
-
-> AddType video/mp4 .mp4
-
-> AddType video/webm .webm
+    AddType video/ogg .ogv
+    AddType video/mp4 .mp4
+    AddType video/webm .webm
 
 
 Some web hosts, in trying to save bandwidth, gzip everything by default—including video files!
 
 In Firefox and Opera, seeking will not be possible or the video may not play at all if a video file is gzipped.
 
-If this is occurring to you please check your server / hosts and disable the gzipping of Ogg and other media files. You can switch off gzipping for video files in your .htaccess file by adding this line:
+If this is occurring to you please check your server / hosts and disable the gzipping of Ogg and other media files.
 
-> SetEnvIfNoCase Request_URI \.(og[gv]|mp4|m4v|webm)$ no-gzip dont-vary
+You can switch off gzipping for video files in your .htaccess file by adding this line:
+
+    SetEnvIfNoCase Request_URI \.(og[gv]|mp4|m4v|webm)$ no-gzip dont-vary
 
 ## VideoJS Documentation
 
