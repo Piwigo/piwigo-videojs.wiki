@@ -1,6 +1,7 @@
 # piwigo-videojs
 
-This place is mean to store the documentation of the plugin [VideoJS](http://www.videojs.com/).
+This place is mean to store the documentation of the plugin [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610).
+
 Feel free to edit it and contribute.
 
 This plugin add the open source HTML5 video player [VideoJS](http://www.videojs.com/) for the web gallery [Piwigo](http://piwigo.org).
