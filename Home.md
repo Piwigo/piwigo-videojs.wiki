@@ -34,7 +34,7 @@ Sample layout:
     +-- pwg_representative
     | +-- video-from-plane.jpg
     +-- thumbnail
-    +-- TN-video-from-ski.png
+    | +-- TN-video-from-ski.png
 
 ## Independent note from the plugin or Piwigo:
 
