@@ -74,3 +74,9 @@ Then Click on "Embed This Player" and copy the custom HTML style code section in
 
 Please note that CustomCSS field can only apply to the default skin.
 
+
+## Support
+To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues)
+
+Help me improve the plugin, rate my [plugin](http://piwigo.org/ext/extension_view.php?eid=610), and if possible please send a greeting message to me ;)
+
