@@ -15,7 +15,7 @@ This plugin add the open source HTML5 video player [VideoJS](http://www.videojs.
 * In piwigo > 2.4, Upload the poster image with NO prefix into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/oceans-clip.jpg).
 * Synchronize
 
-## Requirement:
+## Requirement
 * The video clip must be a support format and must contain no space neither special character.
 * The poster must have the same size of the video.
 * The poster must be in the subdirecotry of the album in thumbnail or pwg_representative.
@@ -36,7 +36,7 @@ Sample layout:
     +-- thumbnail
     | +-- TN-video-from-ski.png
 
-## Independent note from the plugin or Piwigo:
+## Independent note from the plugin or Piwigo
 
 Ensure your webserver is returning the correct mime-types.
 
