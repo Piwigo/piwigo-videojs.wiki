@@ -6,7 +6,29 @@ Feel free to edit it and contribute.
 
 This plugin add the open source HTML5 video player [VideoJS](http://www.videojs.com/) for the web gallery [Piwigo](http://piwigo.org).
 
-## Howto
+## Using the Synchronize tab
+This tab will:
+* Look for all the supported video by the plugin (mp4, ogg, webm)
+* Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
+* Create a thumbnail at the selected second and push it to the DB.
+
+### To test:
+* Copy the video to an album in your gallery.
+* Synchronize as usual, 'Tools' > 'Synchronization'
+* Go to the plugin page 'Plugins' -> 'VideoJS' -> 'Synchronization'
+* Run the Synchronization.
+
+Go back to your album and you should see the thumbnail, Click on it and you should see the video with a poster, Click play and it should start.
+
+### Requirement
+* Ensure you have ffmpeg install '/usr/bin/ffmpeg'.
+* Ensure of permission to read and execute the video file.
+* Ensure of permission to write in the pwg_representative of you albums.
+* Ensure the presence of  'OpenStreetMap' or 'RV Maps & Earth' plugin to allow latitude and longitude support.
+
+I have test it successfully on video from my iPhone.
+
+## Manually
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
 * Upload your video into the new album (eg: galleries/MyVideoClip).
 * In piwigo < 2.4, Create a directory in your new Album call 'thumbnail'
@@ -15,11 +37,11 @@ This plugin add the open source HTML5 video player [VideoJS](http://www.videojs.
 * In piwigo > 2.4, Upload the poster image with NO prefix into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/oceans-clip.jpg).
 * Synchronize
 
-## Requirement
+### Requirement
 * The video clip must be a support format and must contain no space neither special character.
 * The poster must have the same size of the video.
 * The poster must be in the subdirecotry of the album in thumbnail or pwg_representative.
-* The poster must have the prefix 'TN-' if in thumbnail.
+* In piwigo < 2.4, The poster must have the prefix 'TN-'.
 * The poster can be a '.jpg' or '.png' file.
 * The original video size is keep as long as it is below the max_width parameter in the admin panel.
 If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scale via an impressive math formula (divide by 2).
@@ -73,7 +95,6 @@ CustomCSS Field allow you to create your own skin directly from the [VideoJS web
 Then Click on "Embed This Player" and copy the custom HTML style code section into the CustomCSS textarea.
 
 Please note that CustomCSS field can only apply to the default skin.
-
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues)
