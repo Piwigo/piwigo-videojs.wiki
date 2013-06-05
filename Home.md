@@ -12,7 +12,7 @@ This tab will extend the video support of Piwigo:
 * Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
 * Create a thumbnail at the selected second and push it to the DB.
 
-### Usage:
+### Usage
 * Copy the video to an album in your gallery.
 * Synchronize as usual, 'Tools' > 'Synchronization'
 * Go to the plugin page 'Plugins' -> 'VideoJS' -> 'Synchronization'
@@ -28,6 +28,7 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 
 I have test it successfully on video from my iPhone.
 
+### Screenshot
 ![Sample syncronize ouput](https://github.com/xbgmsharp/piwigo-videojs/wiki/syncronize.png)
 
 ## Configuration tab
@@ -59,6 +60,7 @@ If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scal
 
 The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
 
+### Screenshot
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
 
 ## Add video
