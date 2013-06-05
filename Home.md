@@ -6,29 +6,59 @@ Feel free to edit it and contribute.
 
 This plugin add the open source HTML5 video player [VideoJS](http://www.videojs.com/) for the web gallery [Piwigo](http://piwigo.org).
 
-## Using the Synchronize tab
-This tab will:
+## Synchronize tab
+This tab will extend the video support of Piwigo:
 * Look for all the supported video by the plugin (mp4, ogg, webm)
 * Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
 * Create a thumbnail at the selected second and push it to the DB.
 
-### To test:
+### Usage:
 * Copy the video to an album in your gallery.
 * Synchronize as usual, 'Tools' > 'Synchronization'
 * Go to the plugin page 'Plugins' -> 'VideoJS' -> 'Synchronization'
 * Run the Synchronization.
 
-Go back to your album and you should see the thumbnail, Click on it and you should see the video with a poster, Click play and it should start.
+Go back to your album and you should see the thumbnail, Click on it and you should see the video with a poster, Click play and the video should start. Easy enough ;)
 
 ### Requirement
 * Ensure you have ffmpeg install '/usr/bin/ffmpeg'.
 * Ensure of permission to read and execute the video file.
-* Ensure of permission to write in the pwg_representative of you albums.
+* Ensure of permission to write in the pwg_representative of your album.
 * Ensure the presence of  'OpenStreetMap' or 'RV Maps & Earth' plugin to allow latitude and longitude support.
 
 I have test it successfully on video from my iPhone.
 
-## Manually
+
+## Configuration tab
+
+### HTML5 tag
+Those settings allow you to define the default behavior of the player, like Autoplay, Loop, etc...
+
+### Skin
+Skin are from [video-js-skins-channel](https://github.com/pluckee/video-js-skins-channel)
+
+### CustomCSS
+CustomCSS field allow you to create your own skin directly from the [VideoJS website](http://www.videojs.com/).
+
+Once customize, click on "Embed This Player" and copy the custom HTML style code section into the CustomCSS textarea.
+
+Sample style to copy and paste:
+
+    <style type="text/css">
+      .vjs-default-skin { color: #b05757 }
+      .vjs-play-progress, .vjs-volume-level { background-color: #3881a9 }
+      .vjs-control-bar, .vjs-big-play-button { background: rgba(146,63,63,0.7) }
+    </style>
+
+Please note that CustomCSS field can only apply to the default skin.
+
+### Max Width
+The original video size is keep as long as it is below the max_width parameter in the admin panel.
+If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scale via an impressive math formula (divide by 2).
+
+The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
+
+## Add video
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
 * Upload your video into the new album (eg: galleries/MyVideoClip).
 * In piwigo < 2.4, Create a directory in your new Album call 'thumbnail'
@@ -43,9 +73,6 @@ I have test it successfully on video from my iPhone.
 * The poster must be in the subdirecotry of the album in thumbnail or pwg_representative.
 * In piwigo < 2.4, The poster must have the prefix 'TN-'.
 * The poster can be a '.jpg' or '.png' file.
-* The original video size is keep as long as it is below the max_width parameter in the admin panel.
-If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scale via an impressive math formula (divide by 2).
-The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
 
 Sample layout:
 
@@ -84,17 +111,6 @@ You can switch off gzipping for video files in your .htaccess file by adding thi
 ## VideoJS Documentation
 
 Please check [VideoJS](http://www.videojs.com/) Documentation for additional customizing information.
-
-## Skin
-
-Skin are from [video-js-skins-channel](https://github.com/pluckee/video-js-skins-channel)
-
-## CustomCSS
-CustomCSS Field allow you to create your own skin directly from the [VideoJS website](http://www.videojs.com/).
-
-Then Click on "Embed This Player" and copy the custom HTML style code section into the CustomCSS textarea.
-
-Please note that CustomCSS field can only apply to the default skin.
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues)
