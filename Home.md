@@ -28,6 +28,7 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 
 I have test it successfully on video from my iPhone.
 
+![Sample syncronize ouput](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/syncronize.png)
 
 ## Configuration tab
 
@@ -57,6 +58,8 @@ The original video size is keep as long as it is below the max_width parameter i
 If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scale via an impressive math formula (divide by 2).
 
 The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
+
+![Sample output](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/screenshot.jpg)
 
 ## Add video
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
