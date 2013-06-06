@@ -10,6 +10,7 @@ This plugin add the open source HTML5 video player [VideoJS](http://www.videojs.
 This tab will extend the video support of Piwigo:
 * Look for all the supported video by the plugin (mp4, ogg, webm)
 * Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
+    * Support of latitude, longitude required [OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701) or 'RV Maps & Earth' plugin.
 * Create a thumbnail at the selected second and push it to the DB.
 
 ### Usage
