@@ -62,7 +62,12 @@ If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scal
 The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
 
 ### Screenshot
+#### Sample configuration menu
+![Sample configuration menu](https://github.com/xbgmsharp/piwigo-videojs/wiki/config.png)
+
+#### Sample output
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
+
 
 ## Add video
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
