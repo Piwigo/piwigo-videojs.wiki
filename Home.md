@@ -10,9 +10,10 @@ This plugin add the open source HTML5 video player [VideoJS](http://www.videojs.
 This tab will extend the video support of Piwigo:
 * Look for all the supported video by the plugin (mp4, ogg, webm)
 * Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
+    * Support of latitude, longitude required [OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701) or 'RV Maps & Earth' plugin.
 * Create a thumbnail at the selected second and push it to the DB.
 
-### Usage:
+### Usage
 * Copy the video to an album in your gallery.
 * Synchronize as usual, 'Tools' > 'Synchronization'
 * Go to the plugin page 'Plugins' -> 'VideoJS' -> 'Synchronization'
@@ -28,6 +29,8 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 
 I have test it successfully on video from my iPhone.
 
+### Screenshot
+![Sample syncronize ouput](https://github.com/xbgmsharp/piwigo-videojs/wiki/syncronize.png)
 
 ## Configuration tab
 
@@ -57,6 +60,9 @@ The original video size is keep as long as it is below the max_width parameter i
 If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scale via an impressive math formula (divide by 2).
 
 The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
+
+### Screenshot
+![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
 
 ## Add video
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
