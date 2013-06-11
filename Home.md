@@ -22,9 +22,9 @@ This tab will extend the video support of Piwigo:
 Go back to your album and you should see the thumbnail, Click on it and you should see the video with a poster, Click play and the video should start. Easy enough ;)
 
 ### Requirement
-* Ensure you have ffmpeg install '/usr/bin/ffmpeg'.
+* Ensure you have ffmpeg install, eg: '/usr/bin/ffmpeg'.
 * Ensure of permission to read and execute the video file.
-* Ensure of permission to write in the pwg_representative of your album.
+* Ensure of permission to write in the 'pwg_representative' directory of your album.
 * Ensure the presence of  'OpenStreetMap' or 'RV Maps & Earth' plugin to allow latitude and longitude support.
 * Global information about video and the web, [Encoding files to .webm (VP8) and .mp4 (h.264) using ffmpeg](https://github.com/adexin-team/refinerycms-videojs/wiki/Encoding-files-to-.webm-%28VP8%29-and-.mp4-%28h.264%29-using-ffmpeg).
 
@@ -42,7 +42,7 @@ ffmpeg -itsoffset -4 -i "$INFILE" -vcodec mjpeg -vframes 1 -an -f rawvideo -y "$
 ffmpeg -itsoffset -4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -y "$OUTFILE"
 ``
 
-Change number 4 to generate img in different time.
+Change number 4 to generate thumbnail in different time.
 
 I have test it successfully on video from my iPhone.
 
