@@ -102,7 +102,7 @@ The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
 * In piwigo < 2.4, The poster must have the prefix 'TN-'.
 * The poster can be a '.jpg' or '.png' file.
 
-Sample layout in piwigo < 2.4:
+Sample layout in piwigo > 2.4:
 
     galleries
     └── Videos
