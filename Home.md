@@ -102,16 +102,25 @@ The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
 * In piwigo < 2.4, The poster must have the prefix 'TN-'.
 * The poster can be a '.jpg' or '.png' file.
 
-Sample layout:
+Sample layout in piwigo < 2.4:
 
-    +-- honeymoon
-    |-- hotel.png
-    |-- video-from-plane.webm
-    |-- video-from-ski.mp4
-    +-- pwg_representative
-    | +-- video-from-plane.jpg
-    +-- thumbnail
-    | +-- TN-video-from-ski.png
+    galleries
+    └── Videos
+        ├── video1.mp4
+        ├── video2.ogv
+        ├── pwg_representative
+            ├── video1.jpg
+            └── video2.jpg 
+
+Sample layout in piwigo < 2.4:
+
+    galleries
+    └── Videos
+        ├── video1.mp4
+        ├── video2.ogv
+        ├── thumbnail
+            ├── TN-video1.jpg
+            └── TN-video2.jpg
 
 ## Independent note from the plugin or Piwigo
 
