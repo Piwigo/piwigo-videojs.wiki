@@ -4,7 +4,7 @@ This place is mean to store the documentation of the plugin [piwigo-videojs](htt
 
 Feel free to edit it and contribute.
 
-This plugin add the open source HTML5 video player [VideoJS](http://www.videojs.com/) for the web gallery [Piwigo](http://piwigo.org).
+This [plugin](http://piwigo.org/ext/extension_view.php?eid=610) add the open source HTML5 video player [VideoJS](http://www.videojs.com/) for the web gallery [Piwigo](http://piwigo.org).
 
 ## Synchronize tab
 This tab will extend the video support of Piwigo:
