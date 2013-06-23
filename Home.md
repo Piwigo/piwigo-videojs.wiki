@@ -12,10 +12,10 @@ This tab will extend the video support of Piwigo:
 * Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
     * Support of latitude, longitude required [OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701) or 'RV Maps & Earth' plugin.
 * Create a thumbnail at the selected second and push it to the DB.
-* Overwrite any existing thumbnail if requested.
-    * It does not check if the file exist it use theSB entry representative_ext field in the DB.
-* Select the output format JPG (.jpg) or PNG (.png).
-* Choose if you want to apply an overlay on the poster creation.
+* Overwrite any existing thumbnail if selected.
+    * It does not check if the file exist, it use the DB entry 'representative_ext' field in the DB.
+* Create a thumbnail in the output format JPG (.jpg) or PNG (.png).
+* Apply an overlay on the poster creation if selected.
     * Useful if you want to distinct video file from image.
 
 ### Usage
