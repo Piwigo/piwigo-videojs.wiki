@@ -8,15 +8,20 @@ This [plugin](http://piwigo.org/ext/extension_view.php?eid=610) add the open sou
 
 ## Synchronize tab
 This tab will extend the video support of Piwigo:
-* Look for all the supported video by the plugin (mp4, ogg, webm)
+* Look for all the supported video by the plugin (mp4, ogg, webm or MP4, OGG, WEBM)
 * Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
     * Support of latitude, longitude required [OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701) or 'RV Maps & Earth' plugin.
 * Create a thumbnail at the selected second and push it to the DB.
+* Overwrite any existing thumbnail if requested.
+    * It does not check if the file exist it use theSB entry representative_ext field in the DB.
+* Select the output format JPG (.jpg) or PNG (.png).
+* Choose if you want to apply an overlay on the poster creation.
+    * Useful if you want to distinct video file from image.
 
 ### Usage
 * Copy the video to an album in your gallery.
-* Synchronize as usual, 'Tools' > 'Synchronization'
-* Go to the plugin page 'Plugins' -> 'VideoJS' -> 'Synchronization'
+* Synchronize as usual, 'Administration' -> 'Tools' > 'Synchronization'
+* Go to the plugin page  'Administration' -> 'Plugins' -> 'VideoJS' -> 'Synchronization'
 * Run the Synchronization.
 
 Go back to your album and you should see the thumbnail, Click on it and you should see the video with a poster, Click play and the video should start. Easy enough ;)
