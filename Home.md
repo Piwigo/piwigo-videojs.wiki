@@ -32,6 +32,9 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 * Ensure of permission to write in the 'pwg_representative' directory of your album.
 * Ensure the presence of  'OpenStreetMap' or 'RV Maps & Earth' plugin to allow latitude and longitude support.
 * Global information about video and the web, [Encoding files to .webm (VP8) and .mp4 (h.264) using ffmpeg](https://github.com/adexin-team/refinerycms-videojs/wiki/Encoding-files-to-.webm-%28VP8%29-and-.mp4-%28h.264%29-using-ffmpeg).
+* Thumbnail creation of MP4 file require 'libfaac' 'libvo-aacenc' or 'libx264' to be installed on the system.
+* Thumbnail creation of WebM file require 'libvorbis' or 'libvpx' to be installed on the system.
+* Thumbnail creation of OGG file require 'libvorbis' or 'libtheora' to be installed on the system.
 
 The command used to generate thumbnail is as following:
 
