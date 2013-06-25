@@ -7,14 +7,15 @@ Feel free to edit it and contribute.
 This [plugin](http://piwigo.org/ext/extension_view.php?eid=610) add the open source HTML5 video player [VideoJS](http://www.videojs.com/) for the web gallery [Piwigo](http://piwigo.org).
 
 ## Synchronize tab
-This tab will extend the video support of Piwigo:
+This tab extend the video support of Piwigo.
+
 * Look for all the supported video by the plugin (mp4, ogg, webm or MP4, OGG, WEBM)
 * Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
-    * Support of latitude, longitude required [OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701) or 'RV Maps & Earth' plugin.
+    * Support of latitude, longitude required '[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)' or 'RV Maps & Earth' plugin.
 * Create a thumbnail at the selected second and push it to the DB.
     * If the movie is shorter, it fallback to 1 second.
 * Overwrite any existing thumbnail if selected.
-    * It does not check if the file exist, it use the DB entry 'representative_ext' field in the DB.
+    * It does not check if the file exist, it use the 'representative_ext' field in the DB.
 * Create a thumbnail in the output format JPG (.jpg) or PNG (.png).
 * Apply an overlay on the poster creation if selected.
     * Useful if you want to distinct video file from image.
@@ -31,11 +32,11 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 * Ensure you have ffmpeg install, eg: '/usr/bin/ffmpeg'.
 * Ensure of permission to read and execute the video file.
 * Ensure of permission to write in the 'pwg_representative' directory of your album.
-* Ensure the presence of  'OpenStreetMap' or 'RV Maps & Earth' plugin to allow latitude and longitude support.
+* Ensure the presence of '[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)' or 'RV Maps & Earth' plugin to allow latitude and longitude support.
+* Thumbnail support for MP4 file require 'libfaac' 'libvo-aacenc' or 'libx264' to be installed on the system.
+* Thumbnail support for WebM file require 'libvorbis' or 'libvpx' to be installed on the system.
+* Thumbnail support for OGG file require 'libvorbis' or 'libtheora' to be installed on the system.
 * Global information about video and the web, [Encoding files to .webm (VP8) and .mp4 (h.264) using ffmpeg](https://github.com/adexin-team/refinerycms-videojs/wiki/Encoding-files-to-.webm-%28VP8%29-and-.mp4-%28h.264%29-using-ffmpeg).
-* Thumbnail creation of MP4 file require 'libfaac' 'libvo-aacenc' or 'libx264' to be installed on the system.
-* Thumbnail creation of WebM file require 'libvorbis' or 'libvpx' to be installed on the system.
-* Thumbnail creation of OGG file require 'libvorbis' or 'libtheora' to be installed on the system.
 
 The command used to generate thumbnail is as following:
 
