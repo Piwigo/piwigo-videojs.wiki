@@ -22,7 +22,7 @@ This tab extend the video support of Piwigo.
 
 ### Usage
 * Copy the video to an album in your gallery.
-* Synchronize as usual, 'Administration' -> 'Tools' > 'Synchronization'
+* Synchronize as usual, 'Administration' -> 'Tools' -> 'Synchronization'
 * Go to the plugin page  'Administration' -> 'Plugins' -> 'VideoJS' -> 'Synchronization'
 * Run the Synchronization.
 
