@@ -2,9 +2,9 @@
 
 This place is mean to store the documentation of the plugin [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610).
 
-Feel free to edit it and contribute.
+Feel free to edit it, any contributions are appreciated.
 
-This [plugin](http://piwigo.org/ext/extension_view.php?eid=610) has 2 main function:
+[piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 2 main function:
 * Add the open source HTML5 video player [VideoJS](http://www.videojs.com/) for the web gallery [Piwigo](http://piwigo.org).
 * Synchronization of metadata information and poster creation for videos.
 
@@ -74,7 +74,7 @@ Sample layout in piwigo < 2.4:
 
 ## Independent note from the plugin or Piwigo
 
-Ensure your webserver is returning the correct mime-types. You can test using the following commend.
+Ensure your webserver is returning the correct mime-types. You can test using the following command or using the Web Console in Firefox.
 
     $ wget -Sv -O /dev/null http://localhost/piwigo/galleries/videos/video1.ogv
     --2013-07-01 11:13:17--  http://localhost/piwigo/galleries/videos/video1.ogv
