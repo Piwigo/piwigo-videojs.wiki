@@ -1,4 +1,3 @@
-
 This tab extend the video support of Piwigo.
 
 * Look for all the supported video by the plugin (mp4, ogg, webm or MP4, OGG, WEBM)
@@ -13,7 +12,7 @@ This tab extend the video support of Piwigo.
     * Useful if you want to distinct video file from image.
     * You can also use the [MediaIcon plugin](http://piwigo.org/ext/extension_view.php?eid=654) to distinct video file.
 * Create a thumbnail every specifed second.
-    * Use it if the [videojs-thumbnails](Configuration#Plugin) is activated.
+    * To be use, if [videojs-thumbnails plugin](Configuration#Plugin) is activated.
 
 ## Usage
 * Copy the video to an album in your gallery.
