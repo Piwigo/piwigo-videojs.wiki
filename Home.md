@@ -8,6 +8,7 @@ This [plugin](http://piwigo.org/ext/extension_view.php?eid=610) has 2 main funct
 * Add the open source HTML5 video player [VideoJS](http://www.videojs.com/) for the web gallery [Piwigo](http://piwigo.org).
 * Synchronization of metadata information and poster creation for videos.
 
+## Admin Menu
 [[Synchronize]] Details the admin Synchronize menu
 
 [[Configuration]] Details the admin Configuration menu
