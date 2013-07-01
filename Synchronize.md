@@ -1,0 +1,80 @@
+# Synchronize tab
+This tab extend the video support of Piwigo.
+
+* Look for all the supported video by the plugin (mp4, ogg, webm or MP4, OGG, WEBM)
+* Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
+    * Support of latitude, longitude required '[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)' or 'RV Maps & Earth' plugin.
+* Create a poster at the selected second and push it to the DB.
+    * If the movie is shorter, it fallback to 1 second.
+* Overwrite any existing thumbnail if selected.
+    * It does not check if the file exist, it use the 'representative_ext' field in the DB.
+* Create a thumbnail in the output format JPG (.jpg) or PNG (.png).
+* Apply an overlay on the poster creation if selected.
+    * Useful if you want to distinct video file from image.
+    * You can also use the [MediaIcon plugin](http://piwigo.org/ext/extension_view.php?eid=654) to distinct video file.
+* Create a thumbnail every specifed second.
+    * Use it if the [[Configuration#Plugin]videoJS plugin] is activated
+
+## Usage
+* Copy the video to an album in your gallery.
+* Synchronize as usual, 'Administration' -> 'Tools' -> 'Synchronization'
+* Go to the plugin page  'Administration' -> 'Plugins' -> 'VideoJS' -> 'Synchronization'
+* Run the Synchronization.
+
+Go back to your album and you should see the thumbnail, Click on it and you should see the video with a poster, Click play and the video should start. Easy enough ;)
+
+## Requirement
+* Piwigo > 2.4, because the 'pwg_representative' does not exist before.
+* Ensure you have ffmpeg install, eg: '/usr/bin/ffmpeg'.
+* Ensure of permission to read and execute the video file.
+* Ensure of permission to write in the 'pwg_representative' directory of your album.
+* Ensure the presence of '[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)' or 'RV Maps & Earth' plugin to allow latitude and longitude support.
+* Thumbnail support for MP4 file require 'libfaac' 'libvo-aacenc' or 'libx264' to be installed on the system.
+* Thumbnail support for WebM file require 'libvorbis' or 'libvpx' to be installed on the system.
+* Thumbnail support for OGG file require 'libvorbis' or 'libtheora' to be installed on the system.
+* To easily convert you video in a supported format, you can use [HandBrake](http://handbrake.fr/)
+* Global information about video and the web, [Encoding files to .webm (VP8) and .mp4 (h.264) using ffmpeg](https://github.com/adexin-team/refinerycms-videojs/wiki/Encoding-files-to-.webm-%28VP8%29-and-.mp4-%28h.264%29-using-ffmpeg).
+
+I have test it successfully on video from my iPhone.
+
+### Poster generation
+
+The command used to generate the poster is as following:
+
+* for JPG ouput file:
+
+``
+ffmpeg -itsoffset -4 -i "$INFILE" -vcodec mjpeg -vframes 1 -an -f rawvideo -y "$OUTFILE"
+``
+
+* for PNG ouput file:
+
+``
+ffmpeg -itsoffset -4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -y "$OUTFILE"
+``
+
+Change number 4 to generate poster in different time.
+
+### Thumbnail generation
+
+The command used to generate the thumbnail is as following:
+
+* for JPG ouput file:
+
+``
+ffmpeg -itsoffset -4 -i "$INFILE" -vcodec mjpeg -vframes 1 -an -f rawvideo -s 160x68 -y "$OUTFILE"
+``
+
+* for PNG ouput file:
+
+``
+ffmpeg -itsoffset -4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -s 160x68 -y "$OUTFILE"
+``
+
+Change number 4 to generate a thumbnail in different time.
+
+Change number 160x68 to generate a thumbnail in different size.
+
+
+## Screenshot
+![Sample syncronize ouput](https://github.com/xbgmsharp/piwigo-videojs/wiki/syncronize.png)
