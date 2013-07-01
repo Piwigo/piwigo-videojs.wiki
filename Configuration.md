@@ -1,4 +1,3 @@
-# Configuration tab
 
 ## HTML5 tag
 Those settings allow you to define the default behavior of the player, like Autoplay, Loop, etc...
@@ -62,7 +61,7 @@ It will displays the watermark over the video as per screenshot below.
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
 
 ### Sample output with videojs-thumbnails
-![Sample configuration menu](https://github.com/xbgmsharp/piwigo-videojs/wiki/thumbnail.png)
+![Sample output with videojs-thumbnails](https://github.com/xbgmsharp/piwigo-videojs/wiki/thumbnail.png)
 
 ### Sample output with videojs-watermark
-![Sample configuration menu](https://github.com/xbgmsharp/piwigo-videojs/wiki/watermark.png)
+![Sample output with videojs-watermark](https://github.com/xbgmsharp/piwigo-videojs/wiki/watermark.png)
