@@ -1,4 +1,3 @@
-
 ## HTML5 tag
 Those settings allow you to define the default behavior of the player, like Autoplay, Loop, etc...
 
@@ -28,15 +27,15 @@ If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scal
 
 The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
 
-## Plugin
+## VideoJS Plugin
 I develop some videoJS plugin for my need.
 I integrate them into piwigo.
 
 More plugins are available at [VideoJS Plugins](https://github.com/videojs/video.js/wiki/Plugins)
 
-* videojs-zoomrotate: allow to rotate and zoom a video with the poster. It usefull for video taken from mobile device.
-* videojs-thumbnails: displays thumbnail images over the progress bar.
-* videojs-watermark: displays watermark over the video.
+* [videojs-rotatezoom](https://github.com/xbgmsharp/videojs-rotatezoom): allow to rotate and zoom a video with the poster. It useful for video taken from mobile device.
+* [videojs-thumbnails](https://github.com/brightcove/videojs-thumbnails): displays thumbnail images over the progress bar.
+* [videojs-watermark](https://github.com/xbgmsharp/videojs-watermark): displays watermark over the video.
 
 ### videojs-zoomrotate
 You need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.php?eid=578).
