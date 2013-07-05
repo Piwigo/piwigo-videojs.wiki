@@ -51,6 +51,7 @@ It will displays the thumbnail in the progress bar as per screenshot below.
 You can change the thumbnail layout by modifying the class '.vjs-thumbnail' in the file 'video-js/videojs.thumbnails.css' to your need.
 
 For example:
+
     border-style: solid;
     border-width: 1px;
     border-color: red;
@@ -58,6 +59,7 @@ For example:
     -moz-border-radius: 10px;
     border-radius: 10px;
 or:
+
     border:5px solid red;
 
 ### videojs-watermark
