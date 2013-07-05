@@ -44,9 +44,21 @@ You need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.ph
 Note that iOS device read the rotation Atom, therefor have the correct orientation.
 
 ### videojs-thumbnails
-To use this plugin you need to create one or multiple thumbnail every specifed second.
+To use this plugin, you need to create one or multiple thumbnail every specified second.
 
 It will displays the thumbnail in the progress bar as per screenshot below.
+
+You can change the thumbnail layout by modifying the class '.vjs-thumbnail' in the file 'video-js/videojs.thumbnails.css' to your need.
+
+For example:
+    border-style: solid;
+    border-width: 1px;
+    border-color: red;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    border-radius: 10px;
+or:
+    border:5px solid red;
 
 ### videojs-watermark
 To use this plugin you need to activated watermark in the Piwigo configuration, 'Administration' -> 'Configuration' -> 'Options' -> 'Watermark'.
