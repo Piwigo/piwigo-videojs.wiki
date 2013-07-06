@@ -65,6 +65,8 @@ or:
 ### videojs-watermark
 To use this plugin you need to activated watermark in the Piwigo configuration, 'Administration' -> 'Configuration' -> 'Options' -> 'Watermark'.
 
+You can change the watermark layout by modifying the class '.vjs-watermark' in the file 'video-js/videojs.watermark.css' to your need.
+
 It will displays the watermark over the video as per screenshot below.
 
 ## Screenshot
