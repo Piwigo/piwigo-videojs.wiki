@@ -24,7 +24,7 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 
 ## Requirement
 * Piwigo > 2.4, because the 'pwg_representative' does not exist before.
-* Ensure you have mediainfo install, eg: '/usr/bin/mediainfo', [MediaInfo](http://mediaarea.net/en/MediaInfo)
+* Ensure you have mediainfo install, eg: '/usr/bin/mediainfo', [MediaInfo website](http://mediaarea.net/en/MediaInfo)
 * Ensure you have ffmpeg install, eg: '/usr/bin/ffmpeg'.
 * Ensure of permission to read and execute the video file.
 * Ensure of permission to write in the 'pwg_representative' directory of your album.
