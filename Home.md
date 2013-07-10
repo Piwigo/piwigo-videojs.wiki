@@ -47,7 +47,7 @@ However the file never include the GPS data.
 
 ## Requirement
 * The video clip must be a support format (mp4, ogg, webm or MP4, OGG, WEBM) and must contain no space neither special character.
-* The poster must have the same size of the video.
+* The poster must have the same size (width and height) of the video.
 * The poster must be in the subdirecotry of the album in 'thumbnail' or 'pwg_representative'.
 * In piwigo < 2.4, The poster must have the prefix 'TN-'.
 * The poster can be a '.jpg' or '.png' file.
@@ -60,7 +60,7 @@ Sample layout in piwigo > 2.4:
         ├── video2.ogv
         ├── pwg_representative
             ├── video1.jpg
-            └── video2.jpg 
+            └── video2.png 
 
 Sample layout in piwigo < 2.4:
 
@@ -70,7 +70,7 @@ Sample layout in piwigo < 2.4:
         ├── video2.ogv
         ├── thumbnail
             ├── TN-video1.jpg
-            └── TN-video2.jpg
+            └── TN-video2.png
 
 ## Independent note from the plugin or Piwigo
 
