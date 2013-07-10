@@ -28,7 +28,8 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 * Ensure you have mediainfo install, eg: '/usr/bin/mediainfo'.
     * Check [MediaInfo](http://mediaarea.net/en/MediaInfo) website.
     * Only the CLI version is require.
-* Ensure you have ffmpeg install, eg: '/usr/bin/ffmpeg'.
+* Ensure you have FFmpeg install, eg: '/usr/bin/ffmpeg'.
+    * Check [FFmpeg](http://www.ffmpeg.org/) website.
 * Ensure of permission to read and execute the video file.
 * Ensure of permission to write in the 'pwg_representative' directory of your album.
 * Ensure the presence of '[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)' or 'RV Maps & Earth' plugin to allow latitude and longitude support.
