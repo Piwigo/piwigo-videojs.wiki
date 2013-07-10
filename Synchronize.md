@@ -3,6 +3,7 @@ This tab extend the video support of Piwigo.
 * Look for all the supported video by the plugin (mp4, ogg, webm or MP4, OGG, WEBM)
 * Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
     * Support of latitude, longitude required '[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)' or 'RV Maps & Earth' plugin.
+    * Support of Rotation required '[videojs-rotatezoom](Configuration#videojs-plugin)'
 * Create a poster at the selected second and push it to the DB.
     * If the movie is shorter, it fallback to 1 second.
 * Overwrite any existing thumbnail if selected.
@@ -24,7 +25,9 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 
 ## Requirement
 * Piwigo > 2.4, because the 'pwg_representative' does not exist before.
-* Ensure you have mediainfo install, eg: '/usr/bin/mediainfo', [MediaInfo website](http://mediaarea.net/en/MediaInfo)
+* Ensure you have mediainfo install, eg: '/usr/bin/mediainfo'.
+    * Check [MediaInfo](http://mediaarea.net/en/MediaInfo) website.
+    * Only the CLI version is require.
 * Ensure you have ffmpeg install, eg: '/usr/bin/ffmpeg'.
 * Ensure of permission to read and execute the video file.
 * Ensure of permission to write in the 'pwg_representative' directory of your album.
@@ -32,7 +35,7 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 * Thumbnail support for MP4 file require 'libfaac' 'libvo-aacenc' or 'libx264' to be installed on the system.
 * Thumbnail support for WebM file require 'libvorbis' or 'libvpx' to be installed on the system.
 * Thumbnail support for OGG file require 'libvorbis' or 'libtheora' to be installed on the system.
-* To easily convert you video in a supported format, you can use [HandBrake](http://handbrake.fr/)
+* To easily convert your video in a supported format, you can use [HandBrake](http://handbrake.fr/)
 * Global information about video and the web, [Encoding files to .webm (VP8) and .mp4 (h.264) using ffmpeg](https://github.com/adexin-team/refinerycms-videojs/wiki/Encoding-files-to-.webm-%28VP8%29-and-.mp4-%28h.264%29-using-ffmpeg).
 
 I have test it successfully on video from my iPhone.
