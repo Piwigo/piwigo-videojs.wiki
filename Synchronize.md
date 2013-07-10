@@ -24,6 +24,7 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 
 ## Requirement
 * Piwigo > 2.4, because the 'pwg_representative' does not exist before.
+* Ensure you have mediainfo install, eg: '/usr/bin/mediainfo', [MediaInfo](http://mediaarea.net/en/MediaInfo)
 * Ensure you have ffmpeg install, eg: '/usr/bin/ffmpeg'.
 * Ensure of permission to read and execute the video file.
 * Ensure of permission to write in the 'pwg_representative' directory of your album.
@@ -35,6 +36,14 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 * Global information about video and the web, [Encoding files to .webm (VP8) and .mp4 (h.264) using ffmpeg](https://github.com/adexin-team/refinerycms-videojs/wiki/Encoding-files-to-.webm-%28VP8%29-and-.mp4-%28h.264%29-using-ffmpeg).
 
 I have test it successfully on video from my iPhone.
+
+### MediaInfo
+
+The command used to read video metadata is as following:
+
+``
+mediainfo --Full --Output=XML "$VIDEOFILE"
+``
 
 ### Poster generation
 
