@@ -1,9 +1,9 @@
 This tab extend the video support of Piwigo.
 
 * Look for all the supported video by the plugin (mp4, ogg, webm or MP4, OGG, WEBM)
-* Parse the metadata from each video (filesize, width, height, latitude, longitude) and push them to the DB.
+* Parse the metadata from each video (filesize, width, height, latitude, longitude, rotation) and push them to the DB.
     * Support of latitude, longitude required '[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)' or 'RV Maps & Earth' plugin.
-    * Support of Rotation, to be use, if '[videojs-rotatezoom plugin](Configuration#videojs-plugin)' is activated.
+    * Support of rotation, to be use, if '[videojs-rotatezoom plugin](Configuration#videojs-plugin)' is activated.
 * Create a poster at the selected second and push it to the DB.
     * If the movie is shorter, it fallback to the last second.
 * Overwrite any existing thumbnail if selected.
