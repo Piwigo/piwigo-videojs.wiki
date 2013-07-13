@@ -23,9 +23,7 @@ Please note that CustomCSS field can only apply to the default skin.
 
 ### Max Width
 The original video size is keep as long as it is below the max_width parameter in the admin panel.
-If the video is HDReady (1280*720) or FullHD (1920*1080), the video will be scale via an impressive math formula (divide by 2).
-
-The display resolution will for HDReady will be 640*360 and for FullHD 960*540.
+If the video width is higher, the height will be scale and the width equal the max_width parameter.
 
 ## VideoJS Plugin
 I develop some VideoJS plugin for my need. I integrate them into piwigo.
