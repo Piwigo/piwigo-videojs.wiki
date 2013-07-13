@@ -18,10 +18,8 @@ Feel free to edit it, any contributions are appreciated.
 ### Manualy add video and poster
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
 * Upload your video into the new album (eg: galleries/MyVideoClip/video1.mp4).
-* In piwigo < 2.4, Create a directory in your new Album call 'thumbnail'
-* In piwigo < 2.4, Upload the poster image with the prefix 'TN-' into the new thumbnail directory (eg: galleries/MyVideoClip/thumbnail/TN-video1.jpg)
-* In piwigo > 2.4, Create a directory in your new Album call 'pwg_representative'
-* In piwigo > 2.4, Upload the poster image with NO prefix into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/video1.jpg).
+* Create a directory in your new Album call 'pwg_representative'
+* Upload the poster image into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/video1.jpg).
 * Synchronize as usual, 'Administration' -> 'Tools' -> 'Synchronization'
 
 ### Semi-auto add video using [[Synchronize]] tab
@@ -48,29 +46,23 @@ However the file never include the GPS data.
 ## Requirement
 * The video clip must be a support format (mp4, ogg, webm or MP4, OGG, WEBM) and must contain no space neither special character.
 * The poster must have the same size (width and height) of the video.
-* The poster must be in the subdirecotry of the album in 'thumbnail' or 'pwg_representative'.
-* In piwigo < 2.4, The poster must have the prefix 'TN-'.
+* The poster must be in the subdirecotry of the album in 'pwg_representative'.
+* Multiple source must be in the subdirecotry of the album in 'pwg_representative'.
 * The poster can be a '.jpg' or '.png' file.
 
-Sample layout in piwigo > 2.4:
+Sample layout in piwigo:
 
     galleries
     └── Videos
         ├── video1.mp4
         ├── video2.ogv
+        ├── video2.webm
         ├── pwg_representative
             ├── video1.jpg
-            └── video2.png 
-
-Sample layout in piwigo < 2.4:
-
-    galleries
-    └── Videos
-        ├── video1.mp4
-        ├── video2.ogv
-        ├── thumbnail
-            ├── TN-video1.jpg
-            └── TN-video2.png
+            └── video1.wbm
+            └── video2.png
+            └── video2.mp4
+            └── video3.png
 
 ## Independent note from the plugin or Piwigo
 
