@@ -39,9 +39,11 @@ Those only work using the HTML5 player and not when the player fallback to Flash
 More plugins are available at [VideoJS Plugins](https://github.com/videojs/video.js/wiki/Plugins)
 
 ### videojs-zoomrotate
-You need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.php?eid=578).
+To use this plugin, you need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.php?eid=578) (to set manual rotation), or [synchronize](#semi-auto-add-video-using-synchronize-tab) the video.
 
-Note that iOS device read the rotation Atom, therefor have the correct orientation.
+It will rotate the video as per screenshot below.
+
+Note that iOS device does have the rotation Atom, therefor have the correct orientation.
 
 ### videojs-thumbnails
 To use this plugin, you need to create one or multiple thumbnail every specified second.
@@ -75,6 +77,9 @@ It will displays the watermark over the video as per screenshot below.
 
 ### Sample output
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
+
+### Sample output with videojs-zoomrotate
+![Sample output with videojs-zoomrotate](https://github.com/xbgmsharp/piwigo-videojs/wiki/zoomrotate.png)
 
 ### Sample output with videojs-thumbnails
 ![Sample output with videojs-thumbnails](https://github.com/xbgmsharp/piwigo-videojs/wiki/thumbnail.png)
