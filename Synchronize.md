@@ -12,7 +12,7 @@ This tab extend the video support of Piwigo.
 * Apply an overlay on the poster creation if selected.
     * Useful if you want to distinct video file from image.
     * You can also use the [MediaIcon plugin](http://piwigo.org/ext/extension_view.php?eid=654) to distinct video file.
-* Create a thumbnail every specifed second.
+* Create a thumbnail every specified second.
     * To be use, if '[videojs-thumbnails plugin](Configuration#videojs-plugin)' is activated.
 
 ## Usage
@@ -25,7 +25,7 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 
 ## Requirement
 * Piwigo > 2.4, because the 'pwg_representative' does not exist before.
-* Ensure you have mediainfo install, eg: '/usr/bin/mediainfo'.
+* Ensure you have MediaInfo install, eg: '/usr/bin/mediainfo'.
     * Check [MediaInfo](http://mediaarea.net/en/MediaInfo) website.
     * Only the CLI version is require.
 * Ensure you have FFmpeg install, eg: '/usr/bin/ffmpeg'.
@@ -59,13 +59,13 @@ mediainfo "$VIDEOFILE"
 
 The command used to generate the poster is as following:
 
-* for JPG ouput file:
+* for JPG output file:
 
 ``
 ffmpeg -itsoffset -4 -i "$INFILE" -vcodec mjpeg -vframes 1 -an -f rawvideo -y "$OUTFILE"
 ``
 
-* for PNG ouput file:
+* for PNG output file:
 
 ``
 ffmpeg -itsoffset -4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -y "$OUTFILE"
@@ -77,13 +77,13 @@ Change number 4 to generate poster in different time.
 
 The command used to generate the thumbnail is as following:
 
-* for JPG ouput file:
+* for JPG output file:
 
 ``
 ffmpeg -itsoffset -4 -i "$INFILE" -vcodec mjpeg -vframes 1 -an -f rawvideo -s 160x68 -y "$OUTFILE"
 ``
 
-* for PNG ouput file:
+* for PNG output file:
 
 ``
 ffmpeg -itsoffset -4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -s 160x68 -y "$OUTFILE"
@@ -95,4 +95,4 @@ Change number 160x68 to generate a thumbnail in different size.
 
 
 ## Screenshot
-![Sample syncronize ouput](https://github.com/xbgmsharp/piwigo-videojs/wiki/syncronize.png)
+![Sample synchronize ouput](https://github.com/xbgmsharp/piwigo-videojs/wiki/syncronize.png)
