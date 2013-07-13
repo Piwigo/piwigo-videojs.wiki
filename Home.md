@@ -57,11 +57,11 @@ Sample layout in Piwigo:
         ├── video1.mp4
         ├── video2.ogv
         ├── video2.webm
-        ├── pwg_representative
+        └── pwg_representative
             ├── video1.jpg
             ├── video1.wbm
             ├── video2.png
-            └── video2.mp4
+            ├── video2.mp4
             └── video3.png
 
 ## Independent note from the plugin or Piwigo
