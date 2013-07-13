@@ -39,7 +39,7 @@ Those only work using the HTML5 player and not when the player fallback to Flash
 More plugins are available at [VideoJS Plugins](https://github.com/videojs/video.js/wiki/Plugins)
 
 ### videojs-zoomrotate
-To use this plugin, you need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.php?eid=578) (to set manual rotation), or [synchronize](wiki#semi-auto-add-video-using-synchronize-tab) the video.
+To use this plugin, you need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.php?eid=578) (to set manual rotation), or [synchronize](https://github.com/xbgmsharp/piwigo-videojs/wiki#semi-auto-add-video-using-synchronize-tab) the video.
 
 It will rotate the video as per screenshot below.
 
