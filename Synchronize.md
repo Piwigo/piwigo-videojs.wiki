@@ -49,6 +49,12 @@ The command used to read video metadata is as following:
 mediainfo --Full --Output=XML "$VIDEOFILE"
 ``
 
+The human readable version is as following:
+
+``
+mediainfo "$VIDEOFILE"
+``
+
 ### Poster generation
 
 The command used to generate the poster is as following:
