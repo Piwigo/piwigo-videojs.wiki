@@ -23,6 +23,7 @@ Please note that CustomCSS field can only apply to the default skin.
 
 ### Max Width
 The original video size is keep as long as it is below the max_width parameter in the admin panel.
+
 If the video width is higher, the height will be scale and the width equal the max_width parameter.
 
 ## VideoJS Plugin
