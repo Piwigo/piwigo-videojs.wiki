@@ -18,7 +18,7 @@ Feel free to edit it, any contributions are appreciated.
 ### Manualy add video and poster
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
 * Upload your video into the new album (eg: galleries/MyVideoClip/video1.mp4).
-* Create a directory in your new Album call 'pwg_representative'
+* Create a directory in your new album call 'pwg_representative'
 * Upload the poster image into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/video1.jpg).
 * Synchronize as usual, 'Administration' -> 'Tools' -> 'Synchronization'
 
