@@ -59,8 +59,8 @@ Sample layout in Piwigo:
         ├── video2.webm
         ├── pwg_representative
             ├── video1.jpg
-            └── video1.wbm
-            └── video2.png
+            ├── video1.wbm
+            ├── video2.png
             └── video2.mp4
             └── video3.png
 
