@@ -3,7 +3,7 @@ Those settings allow you to define the default behavior of the player, like Auto
 
 ## plugin setting
 ### Skin
-The [designer](http://designer.videojs.com/) allows you to watch changes happen to the skin live as you edit the CSS, making it easier to create a custom look.
+The [Player Skin Designer](http://designer.videojs.com/) allows you to watch changes happen to the skin live as you edit the CSS, making it easier to create a custom look.
 
 Check out this [familiar looking example](http://codepen.io/heff/pen/wtrHL).
 
