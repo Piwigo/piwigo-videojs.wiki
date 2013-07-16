@@ -3,8 +3,13 @@ Those settings allow you to define the default behavior of the player, like Auto
 
 ## plugin setting
 ### Skin
-Skin are from [video-js-skins-channel](https://github.com/pluckee/video-js-skins-channel)
-More skins are available at [VideoJS Skins](https://github.com/videojs/video.js/wiki/Skins)
+The [designer](http://designer.videojs.com/) allows you to watch changes happen to the skin live as you edit the CSS, making it easier to create a custom look.
+
+Check out this [familiar looking example].
+
+Try creating your own and let us know what you think. Better yet, create your own, share it on CodePen.io and post a link in the comments. (It’s probably easiest if you start by forking [this unedited example](http://codepen.io/heff/pen/EarCt).)
+
+Documentation for skins is available at [VideoJS Skins](https://github.com/videojs/video.js/wiki/Skins)
 
 ### CustomCSS
 CustomCSS field allow you to create your own skin directly from the [VideoJS website](http://www.videojs.com/).
