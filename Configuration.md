@@ -40,14 +40,14 @@ More plugins are available at [VideoJS Plugins](https://github.com/videojs/video
 ### videojs-zoomrotate
 To use this plugin, you need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.php?eid=578) (to set manual rotation), or [synchronize](https://github.com/xbgmsharp/piwigo-videojs/wiki#semi-auto-add-video-using-synchronize-tab) the video.
 
-It will rotate the video as per screenshot below.
+It will rotate the video as per screenshot section.
 
 Note that iOS device does have the rotation Atom, therefor have the correct orientation.
 
 ### videojs-thumbnails
 To use this plugin, you need to create one or multiple thumbnail every specified second.
 
-It will displays the thumbnail in the progress bar as per screenshot below.
+It will displays the thumbnail in the progress bar as per screenshot section.
 
 You can change the thumbnail layout by modifying the class '.vjs-thumbnail' in the file 'video-js/videojs.thumbnails.css' to your need.
 
@@ -68,7 +68,7 @@ To use this plugin you need to activated watermark in the Piwigo configuration, 
 
 You can change the watermark layout by modifying the class '.vjs-watermark' in the file 'video-js/videojs.watermark.css' to your need.
 
-It will displays the watermark over the video as per screenshot below.
+It will displays the watermark over the video as per screenshot section.
 
 ## Screenshot
 ### Sample configuration menu
