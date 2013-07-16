@@ -33,9 +33,9 @@ Go back to your album and you should see the thumbnail, Click on it and you shou
 * Ensure of permission to read and execute the video file.
 * Ensure of permission to write in the 'pwg_representative' directory of your album.
 * Ensure the presence of '[OpenStreetMap](http://piwigo.org/ext/extension_view.php?eid=701)' or 'RV Maps & Earth' plugin to allow latitude and longitude support.
-* Thumbnail support for MP4 file require 'libfaac' 'libvo-aacenc' or 'libx264' to be installed on the system.
-* Thumbnail support for WebM file require 'libvorbis' or 'libvpx' to be installed on the system.
-* Thumbnail support for OGG file require 'libvorbis' or 'libtheora' to be installed on the system.
+* Poster/Thumbnail support for MP4 file require 'libfaac' 'libvo-aacenc' or 'libx264' to be installed on the system.
+* Poster/Thumbnail support for WebM file require 'libvorbis' or 'libvpx' to be installed on the system.
+* Poster/Thumbnail support for OGG file require 'libvorbis' or 'libtheora' to be installed on the system.
 * To easily convert your video in a supported format, you can use [HandBrake](http://handbrake.fr/)
 * Global information about video and the web, [Encoding files to .webm (VP8) and .mp4 (h.264) using ffmpeg](https://github.com/adexin-team/refinerycms-videojs/wiki/Encoding-files-to-.webm-%28VP8%29-and-.mp4-%28h.264%29-using-ffmpeg).
 
