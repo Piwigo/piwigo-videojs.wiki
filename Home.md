@@ -39,9 +39,9 @@ No transcoding is need.
 By default the video include GPS data. It also include rotation metadata.
 
 #### Android video
-The file are in '.mp4' by default.
-No transcoding is need.
-However the file never include the GPS data.
+The file are in '.mp4' by default. No transcoding is need.
+
+However the file never include the GPS metadata but does include rotation metadata.
 
 ## Requirement
 * The video clip must be a support format (mp4, ogg, webm or MP4, OGG, WEBM) and must contain no space neither special character.
@@ -56,13 +56,13 @@ Sample layout in Piwigo:
     └── Videos
         ├── video1.mp4
         ├── video2.ogv
-        ├── video2.webm
+        ├── video3.webm
         └── pwg_representative
-            ├── video1.jpg
-            ├── video1.webm
-            ├── video2.png
-            ├── video2.mp4
-            └── video3.png
+            ├── video1.jpg         -- Poster of Video1
+            ├── video1.webm        -- Multiple source of Video1
+            ├── video2.png         -- Poster of Video2
+            ├── video2.mp4         -- Multiple source of Video2
+            └── video3.png         -- Poster of Video3
 
 ## Independent note from the plugin or Piwigo
 
