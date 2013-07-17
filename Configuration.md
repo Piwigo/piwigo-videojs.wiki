@@ -1,13 +1,13 @@
 ## HTML5 tag
 Those settings allow you to define the default behavior of the player, like Autoplay, Loop, etc...
 
-## plugin setting
+## Plugin setting
 ### Skin
 The [Player Skin Designer](http://designer.videojs.com/) allows you to watch changes happen to the skin live as you edit the CSS, making it easier to create a custom look.
 
 Check out this [familiar looking example](http://codepen.io/heff/pen/wtrHL).
 
-Try creating your own and let us know what you think. Better yet, create your own, share it on CodePen.io and post a link in the comments. (It’s probably easiest if you start by forking [this unedited example](http://codepen.io/heff/pen/EarCt).)
+It’s probably easiest if you start by forking [this unedited example](http://codepen.io/heff/pen/EarCt).)
 
 Documentation for skins is available at [VideoJS Skins](https://github.com/videojs/video.js/wiki/Skins)
 
