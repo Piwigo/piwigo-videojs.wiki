@@ -6,9 +6,9 @@ This tab extend the video support of Piwigo.
     * Support of rotation, to be use, if '[videojs-rotatezoom plugin](Configuration#videojs-plugin)' is activated.
 * Create a poster at the selected second and push it to the DB.
     * If the movie is shorter, it fallback to the last second.
-* Overwrite any existing thumbnail if selected.
+* Overwrite any existing poster if selected.
     * It does not check if the file exist, it use the 'representative_ext' field in the DB.
-* Create a thumbnail in the output format JPG (.jpg) or PNG (.png).
+* Create a poster in the output format JPG (.jpg) or PNG (.png).
 * Apply an overlay on the poster creation if selected.
     * Useful if you want to distinct video file from image.
     * You can also use the [MediaIcon plugin](http://piwigo.org/ext/extension_view.php?eid=654) to distinct video file.
