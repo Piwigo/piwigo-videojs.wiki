@@ -11,8 +11,6 @@ It’s probably easiest if you start by forking [this unedited example](http://c
 
 Documentation for skins is available at [VideoJS Skins](https://github.com/videojs/video.js/wiki/Skins)
 
-The skin selection might be remove in the next version, as the repository disappear.
-
 ### CustomCSS
 CustomCSS field allow you to create your own skin directly from the [VideoJS website](http://www.videojs.com/).
 
