@@ -1,7 +1,7 @@
 ## HTML5 tag
 Those settings allow you to define the default behavior of the player, like Autoplay, Loop, etc...
 
-## Plugin setting
+## Plugin settings
 ### Skin
 The [Player Skin Designer](http://designer.videojs.com/) allows you to watch changes happen to the skin live as you edit the CSS, making it easier to create a custom look.
 
@@ -32,6 +32,12 @@ Please note that CustomCSS field can only apply to the default skin.
 The original video size is keep as long as it is below the max_width parameter in the admin panel.
 
 If the video width is higher, the height will be scale and the width equal the max_width parameter.
+
+### Upscale
+
+If video is smaller than max width, it will upscale the video size to max width.
+
+The width equal the max_width parameter.
 
 ## VideoJS Plugin
 I develop some VideoJS plugin for my need. I integrate them into piwigo.
