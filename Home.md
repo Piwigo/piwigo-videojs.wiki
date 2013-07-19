@@ -36,12 +36,12 @@ Mobile video are encode in h.264, at least for iOS and Android.
 iOS generate video with file extension '.mov' but if you rename to '.mp4', it just works.
 No transcoding is need.
 
-By default the video include GPS data. It also include rotation metadata.
+By default video include GPS metadata and rotation metadata.
 
 #### Android video
 The file are in '.mp4' by default. No transcoding is need.
 
-However the file never include the GPS metadata but does include rotation metadata.
+Video never include the GPS metadata but does include rotation metadata.
 
 ## Requirement
 * The video clip must be a support format (mp4, ogg, webm or MP4, OGG, WEBM) and must contain no space neither special character.
