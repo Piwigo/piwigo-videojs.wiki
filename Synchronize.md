@@ -46,7 +46,7 @@ I have test it successfully on video from my iPhone.
 The command used to read video metadata is as following:
 
 ``
-mediainfo --Full --Output=XML "$VIDEOFILE"
+mediainfo --Full --Output=XML --Language=raw "$VIDEOFILE"
 ``
 
 The human readable version is as following:
