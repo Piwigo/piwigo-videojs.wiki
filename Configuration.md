@@ -7,11 +7,13 @@ The [Player Skin Designer](http://designer.videojs.com/) allows you to watch cha
 
 Check out this [familiar looking example](http://codepen.io/heff/pen/wtrHL).
 
-It’s probably easiest if you start by forking [this unedited example](http://codepen.io/heff/pen/EarCt).)
+It’s probably easiest if you start by forking [this unedited example](http://codepen.io/heff/pen/EarCt).
 
-Documentation for skins is available at [VideoJS Skins](https://github.com/videojs/video.js/wiki/Skins)
+Additional documentation for skins is available at [VideoJS Skins](https://github.com/videojs/video.js/wiki/Skins)
 
 ### CustomCSS
+If don't want to create your own style.
+
 CustomCSS field allow you to create your own skin directly from the [VideoJS website](http://www.videojs.com/).
 
 Once customize, click on "Embed This Player" and copy the custom HTML style code section into the CustomCSS textarea.
