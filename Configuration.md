@@ -26,7 +26,7 @@ Sample style to copy and paste:
       .vjs-control-bar, .vjs-big-play-button { background: rgba(146,63,63,0.7) }
     </style>
 
-Please note that CustomCSS field can only apply to the default skin.
+Please note that CustomCSS field only apply to the default skin.
 
 ### Max Width
 The original video size is keep as long as it is below the max_width parameter in the admin panel.
@@ -35,9 +35,9 @@ If the video width is higher, the height will be scale and the width equal the m
 
 ### Upscale
 
-If video is smaller than max width, it will upscale the video size to max width.
+If checked and if the video is smaller than max_width parameter, it will upscale the video size to max width.
 
-The width equal the max_width parameter.
+The width equal the max_width parameter and the height will be scale.
 
 ## VideoJS Plugin
 I develop some VideoJS plugin for my need. I integrate them into piwigo.
@@ -53,14 +53,14 @@ More plugins are available at [VideoJS Plugins](https://github.com/videojs/video
 ### videojs-zoomrotate
 To use this plugin, you need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.php?eid=578) (to set manual rotation), or [synchronize](https://github.com/xbgmsharp/piwigo-videojs/wiki#semi-auto-add-video-using-synchronize-tab) the video.
 
-It will rotate the video as per screenshot section.
+It will rotate the video as per the screenshot section.
 
-Note that iOS device does have the rotation Atom, therefor have the correct orientation.
+Note that iOS device does have the rotation Atom (metadata), therefor have the correct orientation.
 
 ### videojs-thumbnails
 To use this plugin, you need to create one or multiple thumbnail every specified second.
 
-It will displays the thumbnail in the progress bar as per screenshot section.
+It will displays the thumbnail in the progress bar as per the screenshot section.
 
 You can change the thumbnail layout by modifying the class '.vjs-thumbnail' in the file 'video-js/videojs.thumbnails.css' to your need.
 
@@ -81,7 +81,7 @@ To use this plugin you need to activated watermark in the Piwigo configuration, 
 
 You can change the watermark layout by modifying the class '.vjs-watermark' in the file 'video-js/videojs.watermark.css' to your need.
 
-It will displays the watermark over the video as per screenshot section.
+It will displays the watermark over the video as per the screenshot section.
 
 ## Screenshot
 ### Sample configuration menu
