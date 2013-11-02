@@ -102,6 +102,18 @@ You can switch off gzipping for video files in your .htaccess file by adding thi
 
 Please check [VideoJS](http://www.videojs.com/) Documentation for additional customizing information.
 
+## Batch Manager
+
+The plugin support the 'Batch Manager' feature from piwigo.
+
+## Photo Edit
+
+The plugin support the 'Photo Edit' feature from piwigo. It show all metadata of the video.
+
+## Translation
+
+You help by translating the plugin in your language. It is available via the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_videojs) from piwigo
+
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues)
 
