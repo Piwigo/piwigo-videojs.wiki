@@ -109,7 +109,7 @@ The plugin support the 'Batch Manager' feature from piwigo.
 ## Photo Edit
 
 The plugin support the 'Photo Edit' feature from piwigo. It show all metadata of the video.
-![Sample VideoJS photo edit](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_VideoJS_photo_edit.png)
+![Sample VideoJS photo edit](https://github.com/xbgmsharp/piwigo-videojs/wiki/Piwigo_VideoJS_photo_edit.png)
 
 ## Translation
 
