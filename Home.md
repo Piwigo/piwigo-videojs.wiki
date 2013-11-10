@@ -105,15 +105,16 @@ Please check [VideoJS](http://www.videojs.com/) Documentation for additional cus
 ## Batch Manager
 
 The plugin support the 'Batch Manager' feature from piwigo.
+It work in 'global mode' as well as 'single mode'.
 
 ## Photo Edit
 
-The plugin support the 'Photo Edit' feature from piwigo. It show all metadata of the video.
+The plugin support the 'Photo Edit' feature from Piwigo. It show all (useful) metadata of the video as well as poster video source and thumbnail related to Piwigo integration.
 ![Sample VideoJS photo edit](https://github.com/xbgmsharp/piwigo-videojs/wiki/Piwigo_VideoJS_photo_edit.png)
 
 ## Translation
 
-You help by translating the plugin in your language. It is available via the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_videojs) from piwigo
+You can help by translating the plugin in your language. It is available via the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_videojs) from Piwigo
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues)
