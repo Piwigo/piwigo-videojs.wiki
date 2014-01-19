@@ -4,7 +4,9 @@ This place is mean to store the documentation of the plugin [piwigo-videojs](htt
 
 Feel free to edit it, any contributions are appreciated.
 
-[piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 2 main function:
+[piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) main goal is to provide an easy way to play video recorded on smart-phone.
+
+To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 2 main function:
 * Add the open source HTML5 video player [VideoJS](http://www.videojs.com/) for the web gallery [Piwigo](http://piwigo.org).
 * Synchronization of metadata information and poster creation for videos.
 
