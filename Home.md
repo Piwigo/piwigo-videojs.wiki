@@ -57,12 +57,8 @@ The plugin support the 'Photo Edit' feature from Piwigo. It show all (useful) me
 * Upload the poster image into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/video1.jpg).
 * Synchronize as usual, 'Administration' -> 'Tools' -> 'Synchronization'
 
-### Semi-auto add video using [[Synchronize]] tab
-* Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
-* Upload your video into the new album (eg: galleries/MyVideoClip/video1.mp4).
-* Synchronize as usual, 'Administration' -> 'Tools' -> 'Synchronization'
-* Go to the VideoJS plugin page  'Administration' -> 'Plugins' -> 'VideoJS' -> 'Synchronization'
-* Run the Synchronization.
+### Automatic mode use the [[Synchronize]] tab
+If you are hosting your PIWIGO install without root access then how [[Using MediaInfo, ffmpeg without installing it inside the hosting system]]
 
 ### Mobile device video
 Mobile video are encode in h.264, at least for iOS and Android.
