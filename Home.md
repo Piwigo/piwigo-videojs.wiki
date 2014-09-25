@@ -74,6 +74,14 @@ The file are in '.mp4' by default. No transcoding is need.
 
 Video never include the GPS metadata but does include rotation metadata.
 
+## Issue playing MP4
+if your MP4 video isn't played by the plugin and the player remained black.
+In fact, Firefox + VideoJS was prefetching all my video file to get the index which was at the end.
+To make the player starts the video immediately, you need to generate an optimize MP4 file with the index start at the beginning of the video file.
+
+On Linux Debian/Ubuntu, mp4file is provided by mp4v2-utils package (I don't know if there is the same tool for Windows). And the command is :
+    mp4file --optimize <video.mp4>
+
 ## Independent note from the plugin or Piwigo
 
 Ensure your webserver is returning the correct mime-types. You can test using the following command or using the Web Console in Firefox.
