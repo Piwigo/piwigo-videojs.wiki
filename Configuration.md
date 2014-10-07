@@ -5,6 +5,8 @@ Those settings allow you to define the default behavior of the player, like Auto
 ### Skin
 The [Player Skin Designer](http://designer.videojs.com/) allows you to watch changes happen to the skin live as you edit the CSS, making it easier to create a custom look.
 
+Using the http://designer.videojs.com/ mean you create a template.
+
 Check out this [familiar looking example](http://codepen.io/heff/pen/wtrHL).
 
 It’s probably easiest if you start by forking [this unedited example](http://codepen.io/heff/pen/EarCt).
@@ -27,6 +29,22 @@ Sample style to copy and paste:
     </style>
 
 Please note that CustomCSS field only apply to the default skin.
+
+Custom CSS is mean to be used to copy and paste the design from the main [VideoJS website](http://www.videojs.com/).
+What they call the "Embed This Player".
+Here you can change the color and the aspect without the declaration of the icon.
+
+You have multiple options.
+1- Harcode in the template your skin.
+https://github.com/xbgmsharp/piwigo-videojs/blob/master/template/vjs-player.tpl#L2
+
+2- Make it dynamic for reading in main.inc.php
+https://github.com/xbgmsharp/piwigo-videojs/blob/master/main.inc.php#L183
+
+3- Make it dynamic for writing in admin_config.php
+https://github.com/xbgmsharp/piwigo-videojs/blob/master/admin/admin_config.php#L33
+
+4- When you have modify all the code you can send a pull request so I add you skin.
 
 ### Max Width
 The original video size is keep as long as it is below the max_width parameter in the admin panel.
