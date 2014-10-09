@@ -31,6 +31,25 @@ Sample layout in Piwigo:
             ├── video2.mp4         -- Multiple source of Video2
             └── video3.png         -- Poster of Video3
 
+### External tools
+MediaInfo and FFmpeg are require external program of PWG or the plugin.
+You don't need those external tools to play the video as those software are use to generate the thumbnail and poster as well as metadata parsing.
+
+If you are using Debian/Ubuntu:
+
+     # apt-get install ffmpeg mediainfo
+     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.70/libmediainfo0_0.7.70-1_amd64.Debian_7.0.deb
+     # wget http://mediaarea.net/download/binary/mediainfo/0.7.70/mediainfo_0.7.70-1_amd64.Debian_7.0.deb
+     # dpkg -i libmediainfo0_0.7.70-1_amd64.Debian_7.0.deb  mediainfo_0.7.70-1_amd64.Debian_7.0.deb
+
+If you are using RedHat/CentOS/Fedora:
+
+     # yum install ffmpeg mediainfo
+     # wget http://mediaarea.net/download/binary/mediainfo/0.7.70/mediainfo-0.7.70-1.x86_64.RHEL_7.rpm
+     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.70/libmediainfo0-0.7.70-1.x86_64.RHEL_7.rpm
+     # rpm -hiv libmediainfo0-0.7.70-1.x86_64.RHEL_7.rpm mediainfo-0.7.70-1.x86_64.RHEL_7.rpm 
+
+
 ## Admin Menu
 [[Synchronize]] Details the admin Synchronize menu
 
