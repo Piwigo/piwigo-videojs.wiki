@@ -35,6 +35,9 @@ Sample layout in Piwigo:
 MediaInfo and FFmpeg are require external program of PWG or the plugin.
 You don't need those external tools to play the video as those software are use to generate the thumbnail and poster as well as metadata parsing.
 
+FFmpeg can be install using the official distribution repository.
+MediaInfo can be install using the official distribution repository but will need to be upgrade from the official website.
+
 If you are using Debian/Ubuntu:
 
      # apt-get install ffmpeg mediainfo
