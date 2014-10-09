@@ -35,8 +35,8 @@ Sample layout in Piwigo:
 MediaInfo and FFmpeg are require external program of PWG or the plugin.
 You don't need those external tools to play the video as those software are use to generate the thumbnail and poster as well as metadata parsing.
 
-FFmpeg can be install using the official distribution repository.
-MediaInfo can be install using the official distribution repository but will need to be upgrade from the official website.
+[FFmpeg](http://www.ffmpeg.org/) website can be install using the official distribution repository.
+[MediaInfo](http://mediaarea.net/en/MediaInfo) can be install using the official distribution repository but will need to be upgrade from the [MediaInfo](http://mediaarea.net/en/MediaInfo) official website
 
 If you are using Debian/Ubuntu:
 
@@ -54,6 +54,8 @@ If you are using RedHat/CentOS/Fedora:
      # wget http://mediaarea.net/download/binary/libzen0/0.4.29/libzen0-0.4.29-1.x86_64.RHEL_7.rpm
      # rpm -hiv libzen0-0.4.29-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.70-1.x86_64.RHEL_7.rpm mediainfo-0.7.70-1.x86_64.RHEL_7.rpm 
 
+FFmpeg might require additional library please refer to the wiki documentation.
+https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement
 
 ## Admin Menu
 [[Synchronize]] Details the admin Synchronize menu
