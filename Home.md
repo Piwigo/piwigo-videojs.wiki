@@ -31,6 +31,12 @@ Sample layout in Piwigo:
             ├── video2.mp4         -- Multiple source of Video2
             └── video3.png         -- Poster of Video3
 
+
+If you want to use special character in your video you use the Localfiles Editor Plugin and I added these two lines to it:
+
+$conf['sync_chars_regex'] = '/^[a-zA-Z0-9-_. ]+$/';
+$conf['upload_form_all_types'] = true;
+
 ### External tools
 MediaInfo and FFmpeg are require external program of PWG or the plugin.
 You don't need those external tools to play the video as those software are use to generate the thumbnail and poster as well as metadata parsing.
