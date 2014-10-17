@@ -34,8 +34,8 @@ Sample layout in Piwigo:
 
 If you want to use special character in your video you use the Localfiles Editor Plugin and I added these two lines to it:
 
-$conf['sync_chars_regex'] = '/^[a-zA-Z0-9-_. ]+$/';
-$conf['upload_form_all_types'] = true;
+    $conf['sync_chars_regex'] = '/^[a-zA-Z0-9-_. ]+$/';
+    $conf['upload_form_all_types'] = true;
 
 ### External tools
 MediaInfo and FFmpeg are require external program of PWG or the plugin.
