@@ -81,6 +81,10 @@ The plugin support the 'Photo Edit' feature from Piwigo. It show all (useful) me
 
 ## Add video
 
+You need to allow video file, use the Localfiles Editor Plugin and I added this lines to it:
+
+    $conf['upload_form_all_types'] = true;
+
 ### Manualy add video and poster
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
 * Upload your video into the new album (eg: galleries/MyVideoClip/video1.mp4).
