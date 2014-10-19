@@ -1,4 +1,24 @@
 ##  Using MediaInfo, ffmpeg without installing it inside the hosting system
+
+VideoJS in the automatic mode require FFMPEG and MediaInfo to be install.
+The reason is simple, there is no PHP library to manipulate H264 video file.
+
+MediaInfo, You import all metadata manually by editing the table via PHPMyAdmin for example or any SQl tools.
+
+FFMPEG, You generate the thumbnail and poster on your system and upload them to you galleries.
+
+The command used to generate get the correct are on the [wiki](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement)
+
+Now if you want to use automatic mode, here are a few question to guide you in the process.
+
+Do you have root access?
+If so install the program as describe in the [wiki](https://github.com/xbgmsharp/piwigo-videojs/wiki#requirement)
+
+If not, Which distribution? Debian/CentOs, eg: lsb_realease -a
+Which architecture?  32/64, eg: uname -a
+
+Then you can rea below to give you though the manual install. It is for advanced Linux users.
+
 I assume you have a x86_64 system. You can check by running the uname command
 ```
 # uname -a
