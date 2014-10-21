@@ -106,9 +106,9 @@ Regarding ffmpeg has way more dependency so not sure it is worth it.
 
 If you this this message:
 ```
-Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/admin/admin_sync.php on line 87
+Warning: system() has been disabled for security reasons in .../piwigo/plugins/piwigo-videojs/admin/admin_sync.php on line 87
 
-Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/admin/admin_sync.php on line 103
+Warning: system() has been disabled for security reasons in .../piwigo/plugins/piwigo-videojs/admin/admin_sync.php on line 103
 
 Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/include/function_dependencies.php on line 50
 ```
