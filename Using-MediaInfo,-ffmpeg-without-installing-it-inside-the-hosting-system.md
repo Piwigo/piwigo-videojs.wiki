@@ -14,24 +14,10 @@ Now if you want to use automatic mode, here are a few question to guide you in t
 Do you have root access?
 If so install the program as describe in the [wiki](https://github.com/xbgmsharp/piwigo-videojs/wiki#requirement)
 
-If you this this message:
-```
-Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/admin/admin_sync.php on line 87
-
-Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/admin/admin_sync.php on line 103
-
-Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/include/function_dependencies.php on line 50
-```
-
-Then you have no other choice to do a manual sync.
-This mean you need to create the poster yourself and upload then in the pwg_representative of the album.
-Then do a PWG sync and you will be able to play your video.
-
-
 If not, Which distribution? Debian/CentOs, eg: lsb_realease -a
 Which architecture?  32/64, eg: uname -a
 
-Then you can rea below to give you though the manual install. It is for advanced Linux users.
+Then you can read below to give you though the manual install. It is for advanced Linux users.
 
 I assume you have a x86_64 system. You can check by running the uname command
 ```
@@ -116,3 +102,17 @@ Regarding ffmpeg has way more dependency so not sure it is worth it.
 # ldd /usr/bin/ffmpeg | wc -l
 77
 ```
+
+
+If you this this message:
+```
+Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/admin/admin_sync.php on line 87
+
+Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/admin/admin_sync.php on line 103
+
+Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/include/function_dependencies.php on line 50
+```
+
+Then you have no other choice to do a manual sync.
+This mean you need to create the poster yourself and upload then in the pwg_representative of the album.
+Then do a PWG sync and you will be able to play your video.
