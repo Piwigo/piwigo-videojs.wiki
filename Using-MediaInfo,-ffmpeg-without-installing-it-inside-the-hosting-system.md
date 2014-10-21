@@ -110,7 +110,7 @@ Warning: system() has been disabled for security reasons in .../piwigo/plugins/p
 
 Warning: system() has been disabled for security reasons in .../piwigo/plugins/piwigo-videojs/admin/admin_sync.php on line 103
 
-Warning: system() has been disabled for security reasons in /var/www/web86/html/piwigo/plugins/piwigo-videojs/include/function_dependencies.php on line 50
+Warning: system() has been disabled for security reasons in .../piwigo/plugins/piwigo-videojs/include/function_dependencies.php on line 50
 ```
 
 Then you have no other choice to do a manual sync.
