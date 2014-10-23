@@ -1,5 +1,6 @@
 # piwigo-videojs
 
+## Overview
 This place is mean to store the documentation of the plugin [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610).
 
 Feel free to edit it, any contributions are appreciated.
@@ -13,7 +14,7 @@ To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 
 * Integration with the PWG Photo Edit feature.
 * Synchronization of metadata information and poster creation for videos.
 
-[[How to add videos]]
+## [[How to add videos]]
 
 ## Features
 ### Admin Menu
@@ -31,6 +32,11 @@ It works in 'global mode' as well as 'single mode'.
 
 The plugin support the 'Photo Edit' feature from Piwigo. It show all (useful) metadata of the video as well as poster video source and thumbnail related to Piwigo integration.
 ![Sample VideoJS photo edit](https://github.com/xbgmsharp/piwigo-videojs/wiki/Piwigo_VideoJS_photo_edit.png)
+
+
+## VideoJS Documentation
+
+Please check [VideoJS](http://www.videojs.com/) Documentation for additional customizing information.
 
 ## Translation
 
