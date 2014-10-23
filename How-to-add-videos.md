@@ -1,4 +1,6 @@
 # How to add videos
+
+## Step 1
 First let's configure PWG.
 
 You need to allow video file, use the Localfiles Editor Plugin and I added this lines to it:
@@ -53,6 +55,7 @@ $conf['show_exif_fields'] = array(
 
 The first items are EXIF metadata photos related and the lowercase are video related metadata.
 
+## Step 2
 Now, do you have root access to your system?
 
 If yes, you need to install the external tools to use the synchronize page in automatic mode.
