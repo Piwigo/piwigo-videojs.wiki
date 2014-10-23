@@ -84,17 +84,13 @@ If you are using RedHat/CentOS/Fedora:
 FFmpeg might require additional library please refer to the wiki documentation.
 https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement
 
-##### Automatic mode use the [[Synchronize]] tab
-* Upload your video using the PWG WebForm.
-* Go to VideoJS plugin
-  * Synchronize
-* Go to your gallery on the video page.
-  * You should see the video inside a player.
+##### Automatic add video and poster
+Follow the [usage](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#usage) and your done.
 
 #### No I'm NOT root
 If you are hosting your PIWIGO install without root access then how [[Using MediaInfo, ffmpeg without installing it inside the hosting system]]
 
-If you are unable to run command using the PHP system callback, you have to do the process manually. It is not complex.
+If you are unable to run command using the PHP 'system()' call, you have to do the process manually. It is not complex.
 
 ##### Manually add video and poster
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
