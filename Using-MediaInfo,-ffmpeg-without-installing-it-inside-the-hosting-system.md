@@ -7,7 +7,7 @@ MediaInfo, You import all metadata manually by editing the table via PHPMyAdmin 
 
 FFMPEG, You generate the thumbnail and poster on your system and upload them to you galleries.
 
-The command used to generate get the correct are on the [wiki](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement)
+The command used to generate are on the [wiki](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement)
 
 Now if you want to use automatic mode, here are a few question to guide you in the process.
 
