@@ -10,8 +10,12 @@ Now if you want to use automatic mode, here are a few question to guide you in t
 Do you have root access?
 If so install the program as describe in the [wiki](https://github.com/xbgmsharp/piwigo-videojs/wiki#requirement)
 
-If not, Which distribution? Debian/CentOs, eg: lsb_realease -a
-Which architecture?  32/64, eg: uname -a
+If not, Which distribution?
+
+Debian/CentOs, eg: lsb_realease -a
+
+Which architecture?
+32/64, eg: uname -a
 
 Then you can read below to give you though the manual install. It is for advanced Linux users.
 
