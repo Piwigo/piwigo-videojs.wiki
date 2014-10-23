@@ -17,10 +17,17 @@ To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 
 ## [[How to add videos]]
 
 ## Features
-### Admin Menu
-[[Synchronize]] Details the admin Synchronize menu
 
+### Display Video
+![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
+
+### Display Video Metadata
+![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_Video_Metadata.png)
+
+### Admin Menu
 [[Configuration]] Details the admin Configuration menu
+
+[[Synchronize]] Details the admin Synchronize menu
 
 ### Batch Manager
 
