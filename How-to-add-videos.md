@@ -84,14 +84,13 @@ If you are using RedHat/CentOS/Fedora:
      # wget http://mediaarea.net/download/binary/libzen0/0.4.29/libzen0-0.4.29-1.x86_64.RHEL_7.rpm
      # rpm -hiv libzen0-0.4.29-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.70-1.x86_64.RHEL_7.rpm mediainfo-0.7.70-1.x86_64.RHEL_7.rpm 
 
-FFmpeg might require additional library please refer to the wiki documentation.
-https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement
+FFmpeg might [require additional library](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement) please refer to the wiki documentation.
 
 ##### Automatic add video and poster
 Follow the [usage](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#usage) and your done.
 
 #### No I'm NOT root
-If you are hosting your PIWIGO install without root access then how [[Using MediaInfo, ffmpeg without installing it inside the hosting system]]
+If you are hosting your PIWIGO install without root access then read how to [[Using MediaInfo, ffmpeg without installing it inside the hosting system]]
 
 If you are unable to run command using the PHP 'system()' call, you have to do the process manually. It is not complex.
 
