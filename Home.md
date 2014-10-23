@@ -13,7 +13,9 @@ To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 
 * Integration with the PWG Photo Edit feature.
 * Synchronization of metadata information and poster creation for videos.
 
-## Feature
+[[How to add videos]]
+
+## Features
 ### Admin Menu
 [[Synchronize]] Details the admin Synchronize menu
 
@@ -21,7 +23,7 @@ To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 
 
 ### Batch Manager
 
-The plugin support the 'Batch Manager' feature from piwigo.
+The plugin support the 'Batch Manager' feature from Piwigo.
 
 It works in 'global mode' as well as 'single mode'.
 
