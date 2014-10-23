@@ -35,16 +35,19 @@ What they call the "Embed This Player".
 Here you can change the color and the aspect without the declaration of the icon.
 
 You have multiple options.
-1- Harcode in the template your skin.
+
+1. Hardcode in the template your skin.
+
 https://github.com/xbgmsharp/piwigo-videojs/blob/master/template/vjs-player.tpl#L2
 
-2- Make it dynamic for reading in main.inc.php
+2. Make it dynamic for reading in main.inc.php
+
 https://github.com/xbgmsharp/piwigo-videojs/blob/master/main.inc.php#L183
 
-3- Make it dynamic for writing in admin_config.php
+3. Make it dynamic for writing in admin_config.php
 https://github.com/xbgmsharp/piwigo-videojs/blob/master/admin/admin_config.php#L33
 
-4- When you have modify all the code you can send a pull request so I add you skin.
+4. When you have modify all the code you can send a pull request so I add you skin.
 
 ### Max Width
 The original video size is keep as long as it is below the max_width parameter in the admin panel.
