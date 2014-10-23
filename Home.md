@@ -38,7 +38,7 @@ It works in 'global mode' as well as 'single mode'.
 ### Photo Edit
 
 The plugin support the 'Photo Edit' feature from Piwigo. It show all (useful) metadata of the video as well as poster video source and thumbnail related to Piwigo integration.
-![Sample VideoJS photo edit](https://github.com/xbgmsharp/piwigo-videojs/wiki/Piwigo_VideoJS_photo_edit.png)
+![Sample VideoJS photo edit](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_photo_edit.png)
 
 
 ## VideoJS Documentation
