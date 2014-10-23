@@ -7,7 +7,7 @@ You need to allow video file, use the Localfiles Editor Plugin and I added this 
 
 To allow special characters in your video filename, use the Localfiles Editor Plugin and I added this lines to it:
 
-    $conf['sync_chars_regex'] = '/^[(a-zA-Z0-9-_.+&áéíóúàãõ@ )]+$/';
+    $conf['sync_chars_regex'] = '/^[a-zA-Z0-9-_. ]+$/';
 
 You might want to display the metadata information of the video, use the Localfiles Editor Plugin and I added this lines to it:
 ```
