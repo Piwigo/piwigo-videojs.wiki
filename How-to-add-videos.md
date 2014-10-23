@@ -1,6 +1,6 @@
 # How to add videos
 
-## Step 1
+## Step 1 Configure
 First let's configure PWG.
 
 You need to allow video file, use the Localfiles Editor Plugin and I added this lines to it:
@@ -55,7 +55,7 @@ $conf['show_exif_fields'] = array(
 
 The first items are EXIF metadata photos related and the lowercase are video related metadata.
 
-## Step 2
+## Step 2 Install
 Now, do you have root access to your system?
 
 If yes, you need to install the external tools to use the synchronize page in automatic mode.
@@ -102,19 +102,29 @@ If you are unable to run command using the PHP 'system()' call, you have to do t
 * Upload the poster image into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/video1.jpg).
 * Synchronize as usual, 'Administration' -> 'Tools' -> 'Synchronization'
 
-### Mobile device video
-Mobile video are encode in h.264, at least for iOS and Android.
+### Step 3 troubleshoot
+#### Requirement
+* The video clip must be a support format (mp4, ogg, webm or MP4, OGG, WEBM) and must contain no space neither special character.
+* The poster must have the same size (width and height) of the video.
+* The poster must be in the subdirectory of the album in 'pwg_representative'.
+* Multiple source must be in the subdirectory of the album in 'pwg_representative'.
+* The poster can be a '.jpg' or '.png' file.
 
-#### iOS video
-iOS generate video with file extension '.mov' but if you rename to '.mp4', it just works.
-No transcoding is need.
+Sample layout in Piwigo:
 
-By default video include GPS metadata and rotation metadata.
+    galleries
+    └── Videos
+        ├── video1.mp4
+        ├── video2.ogv
+        ├── video3.webm
+        └── pwg_representative
+            ├── video1.jpg         -- Poster of Video1
+            ├── video1.webm        -- Multiple source of Video1
+            ├── video2.png         -- Poster of Video2
+            ├── video2.mp4         -- Multiple source of Video2
+            └── video3.png         -- Poster of Video3
 
-#### Android video
-The file are in '.mp4' by default. No transcoding is need.
 
-Video never include the GPS metadata but does include rotation metadata.
 
 ## Issue playing MP4
 if your MP4 video isn't played by the plugin and the player remained black.
