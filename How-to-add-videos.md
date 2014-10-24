@@ -68,7 +68,9 @@ You don't need those external tools to play the video as those software are use 
 [FFmpeg](http://www.ffmpeg.org/) website can be install using the official distribution repository.
 [MediaInfo](http://mediaarea.net/en/MediaInfo) can be install using the official distribution repository but will need to be upgrade from the [MediaInfo](http://mediaarea.net/en/MediaInfo) official website
 
-If you are using Debian/Ubuntu:
+Be sure to download the correct version according to your distribution and your architecture.
+
+Assuming you are using Debian 7 x64:
 
      # apt-get install ffmpeg mediainfo
      # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.70/libmediainfo0_0.7.70-1_amd64.Debian_7.0.deb
