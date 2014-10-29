@@ -13,7 +13,7 @@ It’s probably easiest if you start by forking [this unedited example](http://c
 
 Additional documentation for skins is available at [VideoJS Skins](https://github.com/videojs/video.js/wiki/Skins)
 
-You can add in your own skin into your gallery, to do so you have multiple options.
+You can add your own skin into your gallery, to do so you have multiple options.
 
 1. Hardcoded in the template your skin.
 
