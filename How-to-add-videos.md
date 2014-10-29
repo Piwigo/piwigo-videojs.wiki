@@ -3,15 +3,15 @@
 ## Step 1 Configure
 First let's configure PWG.
 
-You need to allow video file, use the Localfiles Editor Plugin and I added this lines to it:
+You need to allow video file, use the Localfiles Editor Plugin and added this lines to it:
 
     $conf['upload_form_all_types'] = true;
 
-To allow special characters in your video filename, use the Localfiles Editor Plugin and I added this lines to it:
+To allow special characters in your video filename, use the Localfiles Editor Plugin and added this lines to it:
 
     $conf['sync_chars_regex'] = '/^[a-zA-Z0-9-_. ]+$/';
 
-You might want to display the metadata information of the video, use the Localfiles Editor Plugin and I added this lines to it:
+You might want to display the metadata information of the video, use the Localfiles Editor Plugin and added this lines to it:
 ```
 $conf['show_exif_fields'] = array(
   'Make',
@@ -53,24 +53,26 @@ $conf['show_exif_fields'] = array(
   );
 ```
 
-The first items are EXIF metadata photos related and the lowercase are video related metadata.
+The first EXIF metadata items are photos related and the lowercase one are video related metadata.
 
 ## Step 2 Install
 Now, do you have root access to your system?
 
-If yes, you need to install the external tools to use the synchronize page in automatic mode.
+If yes, you can install the external tools to use the synchronize page in automatic mode.
+You don't need those external tools to play the video.
+Those software are used to generate the poster (ffmpeg) and the thumbnails (ffmpeg) as well as metadata parsing (MediaInfo).
 
 #### Yes I'm root
 #####  External tools
-MediaInfo and FFmpeg are require external program of PWG or the plugin.
-You don't need those external tools to play the video as those software are use to generate the thumbnail and poster as well as metadata parsing.
+MediaInfo and FFmpeg are external program of PWG and of the plugin.
 
-[FFmpeg](http://www.ffmpeg.org/) website can be install using the official distribution repository.
-[MediaInfo](http://mediaarea.net/en/MediaInfo) can be install using the official distribution repository but will need to be upgrade from the [MediaInfo](http://mediaarea.net/en/MediaInfo) official website
+[FFmpeg](http://www.ffmpeg.org/) can be install using the official distribution repository.
+[MediaInfo](http://mediaarea.net/en/MediaInfo) can be install using the official distribution repository. Some version like Debian or RedHat may too old. It is prefer to install from the [MediaInfo](http://mediaarea.net/en/MediaInfo) official website
 
 Be sure to download the correct version according to your distribution and your architecture.
 
-Assuming you are using Debian 7 x64:
+If you are using Debian/Ubuntu like distibution:
+In this sample I used Debian 7 x64.
 
      # apt-get install ffmpeg mediainfo
      # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.70/libmediainfo0_0.7.70-1_amd64.Debian_7.0.deb
@@ -78,7 +80,8 @@ Assuming you are using Debian 7 x64:
      # wget http://mediaarea.net/download/binary/libzen0/0.4.29/libzen0_0.4.29-1_amd64.Debian_7.0.deb
      # dpkg -i libzen0_0.4.29-1_amd64.Debian_7.0.deb libmediainfo0_0.7.70-1_amd64.Debian_7.0.deb  mediainfo_0.7.70-1_amd64.Debian_7.0.deb
 
-If you are using RedHat/CentOS/Fedora:
+If you are using RedHat/CentOS/Fedora like distibution:
+In this sample I used RedHat 7 x64.
 
      # yum install ffmpeg mediainfo
      # wget http://mediaarea.net/download/binary/mediainfo/0.7.70/mediainfo-0.7.70-1.x86_64.RHEL_7.rpm
@@ -86,7 +89,7 @@ If you are using RedHat/CentOS/Fedora:
      # wget http://mediaarea.net/download/binary/libzen0/0.4.29/libzen0-0.4.29-1.x86_64.RHEL_7.rpm
      # rpm -hiv libzen0-0.4.29-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.70-1.x86_64.RHEL_7.rpm mediainfo-0.7.70-1.x86_64.RHEL_7.rpm 
 
-FFmpeg might [require additional library](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement) please refer to the wiki documentation.
+Depending on the input/output format used FFmpeg might [require additional library](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement) please refer to the wiki documentation.
 
 ##### Automatic add video and poster
 Follow the [usage](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#usage) and your done.
@@ -94,7 +97,7 @@ Follow the [usage](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#
 #### No I'm NOT root
 If you are hosting your PIWIGO install without root access then read how to [[Using MediaInfo, ffmpeg without installing it inside the hosting system]]
 
-If you are unable to run command using the PHP 'system()' call, you have to do the process manually. It is not complex.
+If you are unable to run command using the PHP 'system()' call, you have to do the process manually. It is not complex and can be automatize.
 
 ##### Manually add video and poster
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
@@ -166,7 +169,7 @@ Some web hosts, in trying to save bandwidth, gzip everything by default—includ
 
 In Firefox and Opera, seeking will not be possible or the video may not play at all if a video file is gzipped.
 
-If this is occurring to you please check your server / hosts and disable the gzipping of Ogg and other media files.
+If this is occurring to you please check your server / hosts and disable the gzipping of your media files.
 
 You can switch off gzipping for video files in your .htaccess file by adding this line:
 
