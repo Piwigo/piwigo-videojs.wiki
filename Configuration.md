@@ -34,9 +34,9 @@ Custom CSS is mean to be used to copy and paste the design from the main [VideoJ
 What they call the "Embed This Player".
 Here you can change the color and the aspect without the declaration of the icon.
 
-You have multiple options.
+You can create your own skin, to do so you have multiple options.
 
-1. Hardcode in the template your skin.
+1. Hardcoded in the template your skin.
 
 https://github.com/xbgmsharp/piwigo-videojs/blob/master/template/vjs-player.tpl#L2
 
@@ -44,7 +44,8 @@ https://github.com/xbgmsharp/piwigo-videojs/blob/master/template/vjs-player.tpl#
 
 https://github.com/xbgmsharp/piwigo-videojs/blob/master/main.inc.php#L183
 
-3. Make it dynamic for writing in admin_config.php
+3. Make it dynamic for writing in admin/admin_config.php
+
 https://github.com/xbgmsharp/piwigo-videojs/blob/master/admin/admin_config.php#L33
 
 4. When you have modify all the code you can send a pull request so I add you skin.
