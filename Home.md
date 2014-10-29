@@ -9,18 +9,19 @@ Feel free to edit it, any contributions are appreciated.
 
 To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has multiple feature:
 * Display your video using the only open source HTML5 video player [VideoJS](http://www.videojs.com/) on your web gallery [Piwigo](http://piwigo.org).
-* Display your video metadata as if it was and EXIF photo.
+* Display your video metadata as EXIF photo.
 * Integration with the PWG Batch Manager feature.
 * Integration with the PWG Photo Edit feature.
 * Customize the HTML5 video player VideoJS via settings panel.
 * Synchronization of metadata and poster creation for videos.
+* Extra VideoJS plugin.
 
 ## [[How to add videos]]
 
 ## Admin Menu
-[[Configuration]] Tab Details the HTML5 video player customize options menu and integration with my other VideoJS plugin.
+[[Configuration]] Tab. Details the video player customize options menu and integration with my other VideoJS plugin.
 
-[[Synchronize]] Tab Details the usage of synchronize menu for metadata and poster creation for videos.
+[[Synchronize]] Tab .Details the usage for the metadata synchronize menu and the poster creation for videos.
 
 ## Features
 
