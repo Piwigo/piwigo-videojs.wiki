@@ -13,6 +13,22 @@ It’s probably easiest if you start by forking [this unedited example](http://c
 
 Additional documentation for skins is available at [VideoJS Skins](https://github.com/videojs/video.js/wiki/Skins)
 
+You can add in your own skin into your gallery, to do so you have multiple options.
+
+1. Hardcoded in the template your skin.
+
+https://github.com/xbgmsharp/piwigo-videojs/blob/master/template/vjs-player.tpl#L2
+
+2. Make it dynamic for reading in main.inc.php
+
+https://github.com/xbgmsharp/piwigo-videojs/blob/master/main.inc.php#L183
+
+3. Make it dynamic for writing in admin/admin_config.php
+
+https://github.com/xbgmsharp/piwigo-videojs/blob/master/admin/admin_config.php#L33
+
+4. When you have modify all the code you can send a pull request so I add you skin.
+
 ### CustomCSS
 If don't want to create your own style.
 
@@ -29,26 +45,6 @@ Sample style to copy and paste:
     </style>
 
 Please note that CustomCSS field only apply to the default skin.
-
-Custom CSS is mean to be used to copy and paste the design from the main [VideoJS website](http://www.videojs.com/).
-What they call the "Embed This Player".
-Here you can change the color and the aspect without the declaration of the icon.
-
-You can create your own skin, to do so you have multiple options.
-
-1. Hardcoded in the template your skin.
-
-https://github.com/xbgmsharp/piwigo-videojs/blob/master/template/vjs-player.tpl#L2
-
-2. Make it dynamic for reading in main.inc.php
-
-https://github.com/xbgmsharp/piwigo-videojs/blob/master/main.inc.php#L183
-
-3. Make it dynamic for writing in admin/admin_config.php
-
-https://github.com/xbgmsharp/piwigo-videojs/blob/master/admin/admin_config.php#L33
-
-4. When you have modify all the code you can send a pull request so I add you skin.
 
 ### Max Width
 The original video size is keep as long as it is below the max_width parameter in the admin panel.
