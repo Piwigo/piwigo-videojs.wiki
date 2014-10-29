@@ -136,13 +136,13 @@ Sample layout in Piwigo:
             ├── video2.mp4         -- Multiple source of Video2
             └── video3.png         -- Poster of Video3
 
+## Issue content you know
 
+If you have [trouble playing back content you know, ensure it is in [the correct format](http://blog.zencoder.com/2013/09/13/what-formats-do-i-need-for-html5-video/).
 
 ## Issue playing MP4
 
 If your MP4 video isn't played by the plugin and the player remained black.
-
-### Optimize MP4
 In fact, Firefox + VideoJS was prefetching all my video file to get the index which was at the end.
 To make the player starts the video immediately, you need to generate an optimize MP4 file with the index start at the beginning of the video file.
 
@@ -151,11 +151,13 @@ On Linux Debian/Ubuntu, mp4file is provided by mp4v2-utils package (I don't know
     mp4file --optimize <video.mp4>
 
 
-### WebServer
+### Issue WebServer
 
-#### mime-types
+Your HTTP server might not be delivering the content with the correct MIME type. Please double check your content's headers
 
-Ensure your webserver is returning the correct mime-types. You can test using the following command or using the Web Console in Firefox.
+#### MIME type
+
+Ensure your webserver is returning the correct [MIME type](http://en.wikipedia.org/wiki/Internet_media_type#Type_video), you can test using the following command or using the Web Console in Firefox.
 
     $ wget -Sv -O /dev/null http://localhost/piwigo/galleries/videos/video1.ogv
     --2013-07-01 11:13:17--  http://localhost/piwigo/galleries/videos/video1.ogv
