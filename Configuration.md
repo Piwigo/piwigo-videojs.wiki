@@ -1,5 +1,5 @@
 ## HTML5 tag
-Those settings allow you to define the default behavior of the player, like Autoplay, Loop, etc...
+Those settings allow you to define the default behavior of the player, like Autoplay, Loop, Volume, etc...
 
 ## Plugin settings
 ### Skin
