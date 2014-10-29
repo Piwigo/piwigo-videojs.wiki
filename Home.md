@@ -19,9 +19,9 @@ To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 
 ## [[How to add videos]]
 
 ## Admin Menu
-[[Configuration]] Tab. Details the video player customize options menu and integration with my other VideoJS plugin.
+[[Configuration]] Tab. Details the video player customize menu and integration with my other VideoJS plugin.
 
-[[Synchronize]] Tab .Details the usage for the metadata synchronize menu and the poster creation for videos.
+[[Synchronize]] Tab. Details the usage for the metadata synchronize menu and the poster creation for videos.
 
 ## Features
 
