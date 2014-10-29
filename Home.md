@@ -12,9 +12,15 @@ To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 
 * Display your video metadata as if it was and EXIF photo.
 * Integration with the PWG Batch Manager feature.
 * Integration with the PWG Photo Edit feature.
-* Synchronization of metadata information and poster creation for videos.
+* Customize the HTML5 video player VideoJS via settings panel.
+* Synchronization of metadata and poster creation for videos.
 
 ## [[How to add videos]]
+
+## Admin Menu
+[[Configuration]] Tab Details the HTML5 video player customize options menu and integration with my other VideoJS plugin.
+
+[[Synchronize]] Tab Details the usage of synchronize menu for metadata and poster creation for videos.
 
 ## Features
 
@@ -24,26 +30,30 @@ To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 
 ### Display Video Metadata
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_Video_Metadata.png)
 
-### Admin Menu
-[[Configuration]] Details the admin Configuration menu
-
-[[Synchronize]] Details the admin Synchronize menu
-
 ### Batch Manager
 
-The plugin support the 'Batch Manager' feature from Piwigo.
-
-It works in 'global mode' as well as 'single mode'.
+The plugin support the 'Batch Manager' feature from Piwigo. It works in 'global mode' as well as 'single mode'.
+It integrate the automatic synchronization of metadata and poster creation for videos.
+![Sample VideoJS Batch Manager](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_batch_manager.png)
 
 ### Photo Edit
 
 The plugin support the 'Photo Edit' feature from Piwigo. It show all (useful) metadata of the video as well as poster video source and thumbnail related to Piwigo integration.
 ![Sample VideoJS photo edit](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_photo_edit.png)
 
+## Customize the HTML5 video player
+
+The plugin allow to customize the HTML5 video player setting and skins.
+![Sample VideoJS Config](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_config.png)
+
+## Synchronization of metadata and poster creation for videos
+
+The plugin provide an automatic synchronization of metadata and poster creation for videos.
+![Sample VideoJS Sync](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_sync.png)
 
 ## VideoJS Documentation
 
-Please check [VideoJS](http://www.videojs.com/) Documentation for additional customizing information.
+Please check [VideoJS](http://www.videojs.com/) Documentation for additional information.
 
 ## Translation
 
@@ -52,5 +62,5 @@ You can help by translating the plugin in your language. It is available via the
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues)
 
-Help me improve the plugin, rate my [plugin](http://piwigo.org/ext/extension_view.php?eid=610), and if possible please send a greeting message to me ;)
+Help me improve the plugin, rate my [plugin](http://piwigo.org/ext/extension_view.php?eid=610), and if possible please send me a greeting message ;)
 
