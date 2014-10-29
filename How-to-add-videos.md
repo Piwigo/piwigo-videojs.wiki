@@ -11,7 +11,7 @@ To allow special characters in your video filename, use the Localfiles Editor Pl
 
     $conf['sync_chars_regex'] = '/^[a-zA-Z0-9-_. ]+$/';
 
-You might want to display the metadata information of the video, use the Localfiles Editor Plugin and added this lines to it:
+You might want to display the metadata information of the video, use the Localfiles Editor Plugin and added those lines to it:
 ```
 $conf['show_exif_fields'] = array(
   'Make',
@@ -53,14 +53,15 @@ $conf['show_exif_fields'] = array(
   );
 ```
 
-The first EXIF metadata items are photos related and the lowercase one are video related metadata.
+The upper case EXIF metadata items are photos related and the lower case one are video related metadata.
+This sample display all available metadata. You can removed any of those if don't want to expose them.
 
 ## Step 2 Install
 Now, do you have root access to your system?
 
 If yes, you can install the external tools to use the synchronize page in automatic mode.
 You don't need those external tools to play the video.
-Those software are used to generate the poster (ffmpeg) and the thumbnails (ffmpeg) as well as metadata parsing (MediaInfo).
+Those software are used to generate the poster (via ffmpeg) and the thumbnails (via ffmpeg) as well as metadata parsing (via MediaInfo).
 
 #### Yes I'm root
 #####  External tools
@@ -71,7 +72,7 @@ MediaInfo and FFmpeg are external program of PWG and of the plugin.
 
 Be sure to download the correct version according to your distribution and your architecture.
 
-If you are using Debian/Ubuntu like distibution:
+If you are using Debian/Ubuntu like distribution:
 In this sample I used Debian 7 x64.
 
      # apt-get install ffmpeg mediainfo
@@ -80,7 +81,7 @@ In this sample I used Debian 7 x64.
      # wget http://mediaarea.net/download/binary/libzen0/0.4.29/libzen0_0.4.29-1_amd64.Debian_7.0.deb
      # dpkg -i libzen0_0.4.29-1_amd64.Debian_7.0.deb libmediainfo0_0.7.70-1_amd64.Debian_7.0.deb  mediainfo_0.7.70-1_amd64.Debian_7.0.deb
 
-If you are using RedHat/CentOS/Fedora like distibution:
+If you are using RedHat/CentOS/Fedora like distribution:
 In this sample I used RedHat 7 x64.
 
      # yum install ffmpeg mediainfo
@@ -89,15 +90,18 @@ In this sample I used RedHat 7 x64.
      # wget http://mediaarea.net/download/binary/libzen0/0.4.29/libzen0-0.4.29-1.x86_64.RHEL_7.rpm
      # rpm -hiv libzen0-0.4.29-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.70-1.x86_64.RHEL_7.rpm mediainfo-0.7.70-1.x86_64.RHEL_7.rpm 
 
-Depending on the input/output format used FFmpeg might [require additional library](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement) please refer to the wiki documentation.
+Depending on the input/output format used FFmpeg might [required additional library](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement) please refer to the wiki documentation.
 
 ##### Automatic add video and poster
 Follow the [usage](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#usage) and your done.
 
 #### No I'm NOT root
-If you are hosting your PIWIGO install without root access then read how to [[Using MediaInfo, ffmpeg without installing it inside the hosting system]]
+If you are hosting your PIWIGO install without root access then read how to [[Using MediaInfo, ffmpeg without installing it inside the hosting system]].
 
-If you are unable to run command using the PHP 'system()' call, you have to do the process manually. It is not complex and can be automatize.
+Some Hosting company might prevent the use of external program call from PHP.
+This plugin use the PHP 'system()' call.
+In this case you have to do the process manually. It is not complex and can be automatize easily.
+The command use can be found in the [wiki](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#mediainfo).
 
 ##### Manually add video and poster
 * Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
@@ -105,15 +109,18 @@ If you are unable to run command using the PHP 'system()' call, you have to do t
   * You can use the PWG upload feature or use FTP/SSH.
 * Create a directory in your new album call 'pwg_representative'
 * Upload the poster image into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/video1.jpg).
-* Synchronize as usual, 'Administration' -> 'Tools' -> 'Synchronization'
+* Synchronize as usual using only the Piwigo sync, 'Administration' -> 'Tools' -> 'Synchronization'
 
 ### Step 3 troubleshoot
 #### Requirement
-* The video clip must be a support format (mp4, ogg, webm or MP4, OGG, WEBM) and must contain no space neither special character.
+* The video clip must be a support format (mp4, ogg, webm or MP4, OGG, WEBM)
+* The video clip must contain no space neither special character (unless you have configure it).
+* Multiple video source must be in the subdirectory of the album in 'pwg_representative'.
+* Multiple video source must have the same name (filename wo extension) of the video.
 * The poster must have the same size (width and height) of the video.
+* The poster must have the same name (filename wo extension) of the video.
 * The poster must be in the subdirectory of the album in 'pwg_representative'.
-* Multiple source must be in the subdirectory of the album in 'pwg_representative'.
-* The poster can be a '.jpg' or '.png' file.
+* The poster must be valid '.jpg' or '.png' file.
 
 Sample layout in Piwigo:
 
@@ -132,7 +139,10 @@ Sample layout in Piwigo:
 
 
 ## Issue playing MP4
-if your MP4 video isn't played by the plugin and the player remained black.
+
+If your MP4 video isn't played by the plugin and the player remained black.
+
+### Optimize MP4
 In fact, Firefox + VideoJS was prefetching all my video file to get the index which was at the end.
 To make the player starts the video immediately, you need to generate an optimize MP4 file with the index start at the beginning of the video file.
 
@@ -141,7 +151,9 @@ On Linux Debian/Ubuntu, mp4file is provided by mp4v2-utils package (I don't know
     mp4file --optimize <video.mp4>
 
 
-## Independent note from the plugin or Piwigo
+### WebServer
+
+#### mime-types
 
 Ensure your webserver is returning the correct mime-types. You can test using the following command or using the Web Console in Firefox.
 
@@ -158,13 +170,13 @@ Ensure your webserver is returning the correct mime-types. You can test using th
 
 Firefox will NOT play some video (Ogg and Webm) if the mime-type is wrong.
 
-Place these lines in your .htaccess file (in Piwigo root directory) to send the correct mime-types to browsers
+Place these lines in your .htaccess file (in Piwigo root directory) to send the correct mime-types to the browsers
 
     AddType video/ogg .ogv
     AddType video/mp4 .mp4
     AddType video/webm .webm
 
-
+#### Gzip
 Some web hosts, in trying to save bandwidth, gzip everything by default—including video files!
 
 In Firefox and Opera, seeking will not be possible or the video may not play at all if a video file is gzipped.
