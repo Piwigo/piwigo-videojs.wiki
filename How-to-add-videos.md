@@ -111,8 +111,8 @@ The command use can be found in the [wiki](https://github.com/xbgmsharp/piwigo-v
 * Upload the poster image into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/video1.jpg).
 * Synchronize as usual using only the Piwigo sync, 'Administration' -> 'Tools' -> 'Synchronization'
 
-### Step 3 troubleshoot
-#### Requirement
+## Step 3 troubleshoot
+### Requirement
 * The video clip must be a support format (mp4, ogg, webm or MP4, OGG, WEBM)
 * The video clip must contain no space neither special character (unless you have configure it).
 * Multiple video source must be in the subdirectory of the album in 'pwg_representative'.
@@ -136,11 +136,11 @@ Sample layout in Piwigo:
             ├── video2.mp4         -- Multiple source of Video2
             └── video3.png         -- Poster of Video3
 
-## Issue content you know
+### Issue content you know
 
 If you have [trouble playing back content you know, ensure it is in [the correct format](http://blog.zencoder.com/2013/09/13/what-formats-do-i-need-for-html5-video/).
 
-## Issue playing MP4
+### Issue playing MP4
 
 If your MP4 video isn't played by the plugin and the player remained black.
 In fact, Firefox + VideoJS was prefetching all my video file to get the index which was at the end.
