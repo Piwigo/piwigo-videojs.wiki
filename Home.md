@@ -31,6 +31,7 @@ Sample output
 
 ### Display Video Metadata
 Sample output
+
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_Video_Metadata.png)
 
 ### Batch Manager
