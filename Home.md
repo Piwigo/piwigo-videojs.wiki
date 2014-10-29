@@ -26,9 +26,11 @@ To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has 
 ## Features
 
 ### Display Video
+Sample output
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
 
 ### Display Video Metadata
+Sample output
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_Video_Metadata.png)
 
 ### Batch Manager
@@ -46,6 +48,7 @@ The plugin support the 'Photo Edit' feature from Piwigo. It show all (useful) me
 
 The plugin allow to customize the HTML5 video player setting and skins.
 ![Sample VideoJS Config](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_config.png)
+![Sample configuration menu](https://github.com/xbgmsharp/piwigo-videojs/wiki/config.png)
 
 ## Synchronization of metadata and poster creation for videos
 
