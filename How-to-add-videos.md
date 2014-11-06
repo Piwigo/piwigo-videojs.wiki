@@ -50,6 +50,7 @@ $conf['show_exif_fields'] = array(
   'playtime_seconds',
   'sampling_rate',
   'type',
+  'resolution',
   );
 ```
 
