@@ -13,6 +13,7 @@ To allow special characters in your video filename, use the Localfiles Editor Pl
 
 You might want to display the metadata information of the video, use the Localfiles Editor Plugin and added those lines to it:
 ```
+$conf['show_exif'] = true;
 $conf['show_exif_fields'] = array(
   'Make',
   'Model',
