@@ -61,8 +61,8 @@ The plugin provide an automatic synchronization of metadata and poster creation 
 Please check [VideoJS](http://www.videojs.com/) Documentation for additional information.
 
 ## Translation
-
-You can help by translating the plugin in your language. It is available via the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_videojs) from Piwigo
+You can help by translating the plugin in your language. Thanks to the contributors.
+It is available via the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_videojs) from Piwigo
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues)
