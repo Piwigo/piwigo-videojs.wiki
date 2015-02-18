@@ -124,7 +124,8 @@ The command use can be found in the [wiki](https://github.com/xbgmsharp/piwigo-v
 * The poster must have the same size (width and height) of the video.
 * The poster must have the same name (filename wo extension) of the video.
 * The poster must be in the subdirectory of the album in 'pwg_representative'.
-* The poster must be valid '.jpg' or '.png' file.
+* The poster must be a valid '.jpg' or '.png' file.
+* The WEBVTT must be a valid '.vtt' file.
 
 Sample layout in Piwigo:
 
@@ -138,11 +139,14 @@ Sample layout in Piwigo:
             ├── video1.webm        -- Multiple source of Video1
             ├── video2.png         -- Poster of Video2
             ├── video2.mp4         -- Multiple source of Video2
-            └── video3.png         -- Poster of Video3
+            ├── video3.png         -- Poster of Video3
+            └── video3.vtt         -- WEBVTT of Video3
 
 ### Issue content you know
 
 If you have trouble playing back content you know, ensure it is in [the correct format](http://blog.zencoder.com/2013/09/13/what-formats-do-i-need-for-html5-video/).
+
+The main differences between devices is the supported resolution and [H.264 profile](http://en.wikipedia.org/wiki/H.264/MPEG-4_AVC#Profiles). The higher profiles (Main and High) will result in better quality at a certain file size, but they’re harder to decode, meaning older devices can’t support them. Baseline is the most basic, but it’s supported by the most devices.
 
 ### Issue playing MP4
 
