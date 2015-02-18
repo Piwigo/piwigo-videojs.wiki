@@ -74,6 +74,8 @@ MediaInfo and FFmpeg are external program of PWG and of the plugin.
 
 Be sure to download the correct version according to your distribution and your architecture.
 
+Do not use MediaInfo v0.7.72 due to [important XML output is broken](https://sourceforge.net/p/mediainfo/bugs/886/), Use a lower version.
+
 If you are using Debian/Ubuntu like distribution:
 In this sample I used Debian 7 x64.
 
@@ -140,7 +142,7 @@ Sample layout in Piwigo:
 
 ### Issue content you know
 
-If you have [trouble playing back content you know, ensure it is in [the correct format](http://blog.zencoder.com/2013/09/13/what-formats-do-i-need-for-html5-video/).
+If you have trouble playing back content you know, ensure it is in [the correct format](http://blog.zencoder.com/2013/09/13/what-formats-do-i-need-for-html5-video/).
 
 ### Issue playing MP4
 
