@@ -43,6 +43,8 @@ $conf['show_exif_fields'] = array(
   'duration',
   'filesize',
   'format',
+  'formatprofile',
+  'codecid',
   'frame_rate',
   'latitude',
   'longitude',
