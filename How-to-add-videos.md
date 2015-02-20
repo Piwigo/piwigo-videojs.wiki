@@ -148,6 +148,8 @@ Sample layout in Piwigo:
 
 If you have trouble playing back content you know, ensure it is in [the correct format](http://blog.zencoder.com/2013/09/13/what-formats-do-i-need-for-html5-video/).
 
+[Supports HTML5 video](http://www.videojs.com/html5-video-support/)
+
 The main differences between devices is the supported resolution and [H.264 profile](http://en.wikipedia.org/wiki/H.264/MPEG-4_AVC#Profiles). The higher profiles (Main and High) will result in better quality at a certain file size, but they’re harder to decode, meaning older devices can’t support them. Baseline is the most basic, but it’s supported by the most devices.
 
 ### Issue playing MP4
