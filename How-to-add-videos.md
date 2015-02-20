@@ -98,6 +98,9 @@ In this sample I used RedHat 7 x64.
 
 Depending on the input/output format used FFmpeg might [required additional library](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement) please refer to the wiki documentation.
 
+To support all video format conversion, you can run this command, on Debian 7 (Wheezy) 
+     # apt-get install libfaad2 libx264-123 libvorbis0a libvorbisenc2 libvorbisfile3 libvpx1 libxvidcore4
+
 ##### Automatic add video and poster
 Follow the [usage](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#usage) and your done.
 
