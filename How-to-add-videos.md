@@ -130,8 +130,8 @@ The command use can be found in the [wiki](https://github.com/xbgmsharp/piwigo-v
 * The poster must have the same size (width and height) of the video.
 * The poster must have the same name (filename wo extension) of the video.
 * The poster must be in the subdirectory of the album in 'pwg_representative'.
-* The poster must be a valid '.jpg' or '.png' file.
-* The Subtitles (WEBVTT) must be a valid '.vtt' file.
+* The poster must be a valid ``.jpg`` or ``.png`` file.
+* The Subtitles (WEBVTT) must be a valid ``.vtt`` file.
 
 Sample layout in Piwigo:
 
