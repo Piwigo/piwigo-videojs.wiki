@@ -162,8 +162,8 @@ This video format details is play by all browser natively in HTML5:
 ```
 Format                                   : MPEG-4
 Format profile                           : Base Media
-Format/Info                              : Advanced Video Codec
-Format profile                           : High@L3.1
+Video Format/Info                        : Advanced Video Codec
+Video Format profile                     : High@L3.1
 ```
 
 You might consider converting your video, if not in the correct video format profile.
