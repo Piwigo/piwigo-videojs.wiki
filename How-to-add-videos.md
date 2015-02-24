@@ -156,6 +156,7 @@ If you have trouble playing back content you know, ensure it is in [the correct 
 
 The main differences between devices is the supported resolution and [H.264 profile](http://en.wikipedia.org/wiki/H.264/MPEG-4_AVC#Profiles). The higher profiles (Main and High) will result in better quality at a certain file size, but they’re harder to decode, meaning older devices can’t support them. Baseline is the most basic, but it’s supported by the most devices.
 
+This video format details is play by all browser natively in HTML5:
 ```
 Format                                   : MPEG-4
 Format profile                           : Base Media
@@ -163,12 +164,14 @@ Format/Info                              : Advanced Video Codec
 Format profile                           : High@L3.1
 ```
 
-This format details is play by all browser natively in HTML5.
+You might consider converting your video, if not in the correct video format profile.
+
+I personally use [HandBrake](http://handbrake.fr/): It allow converting video from nearly any format to a selection of modern, widely supported codecs.
+
+A sample HandBrakeCLI command to transcode in a supported video format profile.
 ```
 # HandBrakeCLI --optimize --encoder x264 --x264-profile high -i <input_video_file> -o <output_video_file>
 ```
-You might consider converting your video, if not in the correct video format profile.
-I personally use [HandBrake](http://handbrake.fr/): It allow converting video from nearly any format to a selection of modern, widely supported codecs.
 
 ### Issue playing MP4
 
