@@ -166,7 +166,7 @@ Format profile                           : High@L3.1
 
 You might consider converting your video, if not in the correct video format profile.
 
-I personally use [HandBrake](http://handbrake.fr/): It allow converting video from nearly any format to a selection of modern, widely supported codecs.
+I personally use [HandBrake](http://handbrake.fr/) as it allow converting video from nearly any format to a selection of modern, widely supported codecs.
 
 A sample HandBrakeCLI command to transcode in a supported video format profile.
 ```
