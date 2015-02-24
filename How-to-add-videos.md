@@ -156,6 +156,9 @@ If you have trouble playing back content you know, ensure it is in [the correct 
 
 The main differences between devices is the supported resolution and [H.264 profile](http://en.wikipedia.org/wiki/H.264/MPEG-4_AVC#Profiles). The higher profiles (Main and High) will result in better quality at a certain file size, but they’re harder to decode, meaning older devices can’t support them. Baseline is the most basic, but it’s supported by the most devices.
 
+You should consider converting your video, if not in the correct video format profile.
+I personally use [HandBrake](http://handbrake.fr/): It allow converting video from nearly any format to a selection of modern, widely supported codecs.
+
 ### Issue playing MP4
 
 If your MP4 video isn't played by the plugin and the player remained black.
