@@ -165,7 +165,7 @@ Format profile                           : High@L3.1
 
 This format details is play by all browser natively in HTML5.
 ```
-# HandBrakeCLI --optimize --encoder x264 --x264-profile high -i 00029.MP4 -o 00029.mp4
+# HandBrakeCLI --optimize --encoder x264 --x264-profile high -i <input_video_file> -o <output_video_file>
 ```
 You might consider converting your video, if not in the correct video format profile.
 I personally use [HandBrake](http://handbrake.fr/): It allow converting video from nearly any format to a selection of modern, widely supported codecs.
