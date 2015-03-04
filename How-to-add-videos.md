@@ -73,13 +73,14 @@ MediaInfo and FFmpeg are external program of PWG and of the plugin.
 
 [FFmpeg](http://www.ffmpeg.org/) can be install using the official distribution repository.
 For linux system, you can safely replace [FFmpeg](http://www.ffmpeg.org/) by [Avconv](https://libav.org), please refer to [this forum post for more details](http://piwigo.org/forum/viewtopic.php?id=25229).
-[MediaInfo](http://mediaarea.net/en/MediaInfo) can be install using the official distribution repository. Some official distribution repository version like Debian or RedHat may be too old. It is prefer to install from the [MediaInfo](http://mediaarea.net/en/MediaInfo) official website.
+[MediaInfo](http://mediaarea.net/en/MediaInfo) can be install using the official distribution repository. Some official distribution repository like Debian or RedHat may out of date (too old). It is prefer to install from the [MediaInfo](http://mediaarea.net/en/MediaInfo) official website.
 
 Be sure to download the correct version according to your distribution and your architecture.
 
-Do not use MediaInfo v0.7.72 due to [important XML output is broken](https://sourceforge.net/p/mediainfo/bugs/886/), Use a lower version eg v0.7.71.
+Do not use MediaInfo v0.7.72 due to [important XML output is broken](https://sourceforge.net/p/mediainfo/bugs/886/), Use a lower version eg: v0.7.71 until a new version is release.
 
 If you are using Debian/Ubuntu like distribution:
+
 In this sample I used Debian 7 x64.
 
      # apt-get install ffmpeg mediainfo
@@ -89,6 +90,7 @@ In this sample I used Debian 7 x64.
      # dpkg -i libzen0_0.4.29-1_amd64.Debian_7.0.deb libmediainfo0_0.7.71-1_amd64.Debian_7.0.deb  mediainfo_0.7.71-1_amd64.Debian_7.0.deb
 
 If you are using RedHat/CentOS/Fedora like distribution:
+
 In this sample I used RedHat 7 x64.
 
      # yum install ffmpeg mediainfo
@@ -101,7 +103,8 @@ If you are using Windows x64:
 
      # http://mediaarea.net/download/binary/mediainfo/0.7.71/MediaInfo_CLI_0.7.71_Windows_x64.zip
 
-On Windows MediaInfo and FFmpeg must the full path (to the exe files) are entered in program dependencies when the programs not in the environment path.
+
+If MediaInfo and FFmpeg are not in the environment path. You must set the full path (to the exe files and quote for windows) in program dependencies.
 
 Depending on the input/output format used FFmpeg might [required additional library](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement) please refer to the wiki documentation.
 
