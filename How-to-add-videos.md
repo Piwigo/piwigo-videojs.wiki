@@ -100,6 +100,8 @@ If you are using Windows x64:
 
      # http://mediaarea.net/download/binary/mediainfo/0.7.71/MediaInfo_CLI_0.7.71_Windows_x64.zip
 
+On Windows MediaInfo and FFmpeg must the full path (to the exe files) are entered in program dependencies when the programs not in the environment path.
+
 Depending on the input/output format used FFmpeg might [required additional library](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement) please refer to the wiki documentation.
 
 To support all video format conversion, you can run this command, on Debian 7 (Wheezy):
