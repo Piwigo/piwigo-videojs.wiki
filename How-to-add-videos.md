@@ -73,7 +73,7 @@ MediaInfo and FFmpeg are external program of PWG and of the plugin.
 
 [FFmpeg](http://www.ffmpeg.org/) can be install using the official distribution repository.
 For linux system, you can safely replace [FFmpeg](http://www.ffmpeg.org/) by [Avconv](https://libav.org), please refer to [this forum post for more details](http://piwigo.org/forum/viewtopic.php?id=25229).
-[MediaInfo](http://mediaarea.net/en/MediaInfo) can be install using the official distribution repository. Some version like Debian or RedHat may too old. It is prefer to install from the [MediaInfo](http://mediaarea.net/en/MediaInfo) official website
+[MediaInfo](http://mediaarea.net/en/MediaInfo) can be install using the official distribution repository. Some official distribution repository version like Debian or RedHat may be too old. It is prefer to install from the [MediaInfo](http://mediaarea.net/en/MediaInfo) official website.
 
 Be sure to download the correct version according to your distribution and your architecture.
 
