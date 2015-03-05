@@ -103,4 +103,4 @@ Change number 160x68 to generate a thumbnail in different size.
 
 
 ## Screenshot
-![Sample synchronize ouput](https://github.com/xbgmsharp/piwigo-videojs/wiki/syncronize.png)
+![Sample synchronize ouput](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_sync.png)
