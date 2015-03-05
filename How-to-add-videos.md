@@ -3,15 +3,19 @@
 ## Step 1 Configure
 First let's configure PWG.
 
-You need to allow video file, use the Localfiles Editor Plugin and added this lines to it:
+Use the LocalFiles Editor Plugin 'Administration' -> ' Plugins ' -> 'LocalFiles Editor'
+
+### Add video support
+You need to allow video file, use the LocalFiles Editor Plugin and added this lines to it:
 
     $conf['upload_form_all_types'] = true;
 
-To allow special characters in your video filename, use the Localfiles Editor Plugin and added this lines to it:
+To allow special characters in your video filename, use the LocalFiles Editor Plugin and added this lines to it:
 
     $conf['sync_chars_regex'] = '/^[a-zA-Z0-9-_. ]+$/';
 
-You might want to display the metadata information of the video, use the Localfiles Editor Plugin and added those lines to it:
+### Add video metadata support
+You might want to display the metadata information of the video, use the LocalFiles Editor Plugin and added those lines to it:
 ```
 $conf['show_exif'] = true;
 $conf['show_exif_fields'] = array(
@@ -57,8 +61,9 @@ $conf['show_exif_fields'] = array(
   );
 ```
 
-The upper case EXIF metadata items are photos related and the lower case one are video related metadata.
-This sample display all available metadata. You can removed any of those if don't want to expose them.
+The upper case EXIF metadata items are photos related and the lower case (starting at bitrate) one are video related metadata.
+
+[This sample display all available metadata](https://github.com/xbgmsharp/piwigo-videojs/wiki#display-video-metadata). You can removed any of those if don't want to expose them.
 
 ## Step 2 Install
 Now, do you have root access to your system?
@@ -70,6 +75,8 @@ Those software are used to generate the poster (via ffmpeg) and the thumbnails (
 #### Yes I'm root
 #####  External tools
 MediaInfo and FFmpeg are external program of PWG and of the plugin.
+
+You don't need those external tools to play the video.
 
 [FFmpeg](http://www.ffmpeg.org/) can be install using the official distribution repository.
 For linux system, you can safely replace [FFmpeg](http://www.ffmpeg.org/) by [Avconv](https://libav.org), please refer to [this forum post for more details](http://piwigo.org/forum/viewtopic.php?id=25229).
