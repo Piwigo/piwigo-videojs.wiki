@@ -54,7 +54,7 @@ The plugin allow to customize the HTML5 video player setting and skins.
 ## Synchronization of metadata and poster creation for videos
 
 The plugin provide an automatic synchronization of metadata and poster creation for videos.
-![Sample VideoJS Sync](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_sync.png)
+![Sample VideoJS Sync](https://github.com/xbgmsharp/piwigo-videojs/wiki/syncronize.png)
 
 ## VideoJS Documentation
 
