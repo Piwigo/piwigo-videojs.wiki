@@ -103,7 +103,7 @@ It will displays the watermark over the video as per the screenshot section.
 
 ## Screenshot
 ### Sample configuration menu
-![Sample configuration menu](https://github.com/xbgmsharp/piwigo-videojs/wiki/config.png)
+![Sample configuration menu](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_config.png)
 
 ### Sample output
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
