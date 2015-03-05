@@ -49,12 +49,11 @@ The plugin support the 'Photo Edit' feature from Piwigo. It show all (useful) me
 
 The plugin allow to customize the HTML5 video player setting and skins.
 ![Sample VideoJS Config](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_config.png)
-![Sample configuration menu](https://github.com/xbgmsharp/piwigo-videojs/wiki/config.png)
 
 ## Synchronization of metadata and poster creation for videos
 
 The plugin provide an automatic synchronization of metadata and poster creation for videos.
-![Sample VideoJS Sync](https://github.com/xbgmsharp/piwigo-videojs/wiki/syncronize.png)
+![Sample VideoJS Sync](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_sync.png)
 
 ## VideoJS Documentation
 
