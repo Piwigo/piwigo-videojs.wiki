@@ -110,7 +110,7 @@ If you are using Windows x64:
 
      # http://mediaarea.net/download/binary/mediainfo/0.7.71/MediaInfo_CLI_0.7.71_Windows_x64.zip
 
-If you are using Windows x32:
+If you are using Windows i386/x32:
 
      # http://mediaarea.net/download/binary/mediainfo/0.7.72/MediaInfo_CLI_0.7.72_Windows_i386.zip
 
