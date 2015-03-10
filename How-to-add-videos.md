@@ -135,10 +135,13 @@ In this case you have to do the process manually. It is not complex and can be a
 The command use can be found in the [wiki](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#mediainfo).
 
 ##### Manually add video and poster
-* Create a new album (MyVideoClip) via the admin panel or directly in your 'galleries' directory.
+If you don't have MediaInfo or FFmpeg install, you can use virtual album or normal album.
+You need to create the folder ``pwg_representative`` in the video folder.
+
+* Create a new album (MyVideoClip) via the admin panel or directly in your ``galleries`` directory.
 * Upload your video into the new album (eg: galleries/MyVideoClip/video1.mp4).
   * You can use the PWG upload feature or use FTP/SSH.
-* Create a directory in your new album call 'pwg_representative'
+* Create a directory in your new album call ``pwg_representative``
 * Upload the poster image into the pwg_representative directory (eg: galleries/MyVideoClip/pwg_representative/video1.jpg).
 * Synchronize as usual using only the Piwigo sync, 'Administration' -> 'Tools' -> 'Synchronization'
 
