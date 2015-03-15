@@ -130,7 +130,8 @@ Follow the [usage](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#
 If you are hosting your PIWIGO install without root access then read how to [[Using MediaInfo, ffmpeg without installing it inside the hosting system]].
 
 Some Hosting company might prevent the use of external program call from PHP.
-This plugin use the PHP 'system()' call.
+This plugin use the PHP ``system()`` and ``shell_exec()`` call.
+
 In this case you have to do the process manually. It is not complex and can be automatize easily.
 The command use can be found in the [wiki](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#mediainfo).
 
