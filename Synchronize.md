@@ -101,7 +101,7 @@ ffmpeg -ss 4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -vf scale='160:
 
 Change number 4 to generate a thumbnail in different time.
 
-Change width number 160 to generate a thumbnail in different size.
+Change number 160 to generate a thumbnail with a different width.
 
 To respect the aspect ration, it takes thumbnail output width (ow), divides it by aspect ratio (a), truncates digits after decimal point.
 
