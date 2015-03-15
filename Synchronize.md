@@ -65,18 +65,20 @@ mediainfo "$VIDEOFILE"
 
 ### Poster generation
 
+The command works with ffmpeg and avconv.
+
 The command used to generate the poster is as following:
 
 * for JPG output file:
 
 ``
-ffmpeg -itsoffset -4 -i "$INFILE" -vcodec mjpeg -vframes 1 -an -f rawvideo -y "$OUTFILE"
+ffmpeg -ss 4 -i "$INFILE" -vcodec mjpeg -vframes 1 -an -f rawvideo -y "$OUTFILE"
 ``
 
 * for PNG output file:
 
 ``
-ffmpeg -itsoffset -4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -y "$OUTFILE"
+ffmpeg -ss 4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -y "$OUTFILE"
 ``
 
 Change number 4 to generate poster in different time.
@@ -88,19 +90,20 @@ The command used to generate the thumbnail is as following:
 * for JPG output file:
 
 ``
-ffmpeg -itsoffset -4 -i "$INFILE" -vcodec mjpeg -vframes 1 -an -f rawvideo -s 160x68 -y "$OUTFILE"
+ffmpeg -ss 4 -i "$INFILE" -vcodec mjpeg -vframes 1 -an -f rawvideo -vf scale='160:trunc(ow/a)' -y "$OUTFILE"
 ``
 
 * for PNG output file:
 
 ``
-ffmpeg -itsoffset -4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -s 160x68 -y "$OUTFILE"
+ffmpeg -ss 4 -i "$INFILE" -vcodec png -vframes 1 -an -f rawvideo -vf scale='160:trunc(ow/a)' -y "$OUTFILE"
 ``
 
 Change number 4 to generate a thumbnail in different time.
 
-Change number 160x68 to generate a thumbnail in different size.
+Change width number 160 to generate a thumbnail in different size.
 
+To respect the aspect ration, it takes thumbnail output width (ow), divides it by aspect ratio (a), truncates digits after decimal point.
 
 ## Screenshot
 ![Sample synchronize ouput](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_sync.png)
