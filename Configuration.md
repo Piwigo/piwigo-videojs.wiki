@@ -71,16 +71,16 @@ More plugins are available at [VideoJS Plugins](https://github.com/videojs/video
 ### videojs-zoomrotate
 
 There is 2 possibles scenarios:
-The video has the rotation Atom (metadata). No action are require. On sync it will populate the data.
-The video does not the rotation Atom (metadata), then you must specify you want the video rotate by using the Rotate Image plugin.
+The video has the rotation metadata. No action are require. On sync it will populate the data.
+The video does not the rotation metadata, then you must specify you want the video to be rotate.
 
-Then when you play the video and if the videojs-zoomrotate plugin is enable. It will read the data and rotate and zoom the video. This only work on video play inside the HTML5 player and not the flash player.
+Then when you play the video and if the videojs-zoomrotate plugin is enable. It will read the data from PWG database and then rotate and zoom the video. This only work on video play inside the HTML5 player and not when the player fallback to Flash.
 
 To use this plugin, you need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.php?eid=578) to set manual rotation, or [synchronize](https://github.com/xbgmsharp/piwigo-videojs/wiki#semi-auto-add-video-using-synchronize-tab) the video.
 
 It will rotate the video as per the screenshot section.
 
-Note that iOS device does have the rotation Atom (metadata), therefor have the correct orientation.
+Note that iOS device does have the rotation metadata), therefor have the correct orientation.
 
 ### videojs-thumbnails
 To use this plugin, you need to create one or multiple thumbnail every specified second.
