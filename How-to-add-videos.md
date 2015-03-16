@@ -58,6 +58,7 @@ $conf['show_exif_fields'] = array(
   'sampling_rate',
   'type',
   'resolution',
+  'rotation',
   );
 ```
 
