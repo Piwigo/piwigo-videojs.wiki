@@ -58,7 +58,7 @@ If checked and if the video is smaller than max_width parameter, it will upscale
 The width equal the max_width parameter and the height will be scale.
 
 ## VideoJS Plugin
-I develop some VideoJS plugin for my need. I integrate them into piwigo.
+I develop some VideoJS plugin for my need. I integrate them into Piwigo.
 
 * [videojs-rotatezoom](https://github.com/xbgmsharp/videojs-rotatezoom): allow to rotate and zoom a video with the poster. It useful for video taken from mobile device.
 * [videojs-thumbnails](https://github.com/brightcove/videojs-thumbnails): displays thumbnail images over the progress bar.
@@ -72,11 +72,9 @@ More plugins are available at [VideoJS Plugins](https://github.com/videojs/video
 
 There is 2 possibles scenarios:
 The video has the rotation metadata. No action are require. On sync it will populate the data.
-The video does not the rotation metadata, then you must specify you want the video to be rotate.
+The video does not the rotation metadata, then you must specify manually you want the video to be rotate. To do use the rotate tab of the VideoJS plugin.
 
 Then when you play the video and if the videojs-zoomrotate plugin is enable. It will read the data from PWG database and then rotate and zoom the video. This only work on video play inside the HTML5 player and not when the player fallback to Flash.
-
-To use this plugin, you need to install [rotateImage plugin](http://piwigo.org/ext/extension_view.php?eid=578) to set manual rotation, or [synchronize](https://github.com/xbgmsharp/piwigo-videojs/wiki#semi-auto-add-video-using-synchronize-tab) the video.
 
 It will rotate the video as per the screenshot section.
 
