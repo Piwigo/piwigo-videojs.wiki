@@ -49,7 +49,8 @@ The first tab call ``VideoJS`` display all (useful) metadata of the video as wel
 
 The second tab call ``Rotate`` allows to set the rotation parameter in the database.
 It appears only on video supported by the VideoJS plugin.
-It reads the value from the database.
+It reads the value from the database. It is useful for video that does not include the rotation metadata.
+It is use in conjunction with the [videojs-rotatezoom plugin](https://github.com/xbgmsharp/piwigo-videojs/wiki/Configuration#videojs-zoomrotate).
 There is no action done on the video neither on poster.
 ![Sample VideoJS photo edit rotate](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_photo_edit_rotate.png)
 
