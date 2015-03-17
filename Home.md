@@ -44,10 +44,10 @@ It integrate the automatic synchronization of metadata and poster creation for v
 
 The plugin support the 'Photo Edit' feature from Piwigo. It is split in 2 tabulations.
 
-The first tab show all (useful) metadata of the video as well as poster video source and thumbnail, etc related to Piwigo integration.
+The first tab call ``VideoJS`` display all (useful) metadata of the video as well as poster video source and thumbnail, etc related to the Piwigo integration.
 ![Sample VideoJS photo edit](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_photo_edit.png)
 
-The second tab call Rotate allows to set the rotation parameter in the database.
+The second tab call ``Rotate`` allows to set the rotation parameter in the database.
 It appears only on video supported by the VideoJS plugin.
 It reads the value from the database.
 There is no action done on the video neither on poster.
