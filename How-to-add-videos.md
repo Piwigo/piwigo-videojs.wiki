@@ -201,6 +201,13 @@ A sample HandBrakeCLI command to transcode in a supported video format profile.
 # HandBrakeCLI --optimize --encoder x264 --x264-profile high -i <input_video_file> -o <output_video_file>
 ```
 
+Another sample command to transcode from iPhone in a supported video format profile.
+```
+# ffmpeg -i iphone.mov -threads 4 -c:v libx264 -preset slow -profile:v high -c:a libfdk_aac -vf scale=-1:720 newmovie.mp4
+# exiftool −overwrite_original_in_place -r -tagsFromFile iphone.mov "-gps:*" newmovie.mp4
+# mp4file --optimize newmovie.mp4
+```
+
 ### Issue playing MP4
 
 If your MP4 video isn't played by the plugin and the player remained black.
