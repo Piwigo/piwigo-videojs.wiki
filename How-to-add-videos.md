@@ -94,8 +94,8 @@ In this sample I used Debian 7 x64.
      # apt-get install ffmpeg mediainfo
      # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.71/libmediainfo0_0.7.71-1_amd64.Debian_7.0.deb
      # wget http://mediaarea.net/download/binary/mediainfo/0.7.71/mediainfo_0.7.71-1_amd64.Debian_7.0.deb
-     # wget http://mediaarea.net/download/binary/libzen0/0.4.29/libzen0_0.4.29-1_amd64.Debian_7.0.deb
-     # dpkg -i libzen0_0.4.29-1_amd64.Debian_7.0.deb libmediainfo0_0.7.71-1_amd64.Debian_7.0.deb  mediainfo_0.7.71-1_amd64.Debian_7.0.deb
+     # wget http://mediaarea.net/download/binary/libzen0/0.4.30/libzen0_0.4.30-1_amd64.Debian_7.0.deb
+     # dpkg -i libzen0_0.4.30-1_amd64.Debian_7.0.deb libmediainfo0_0.7.71-1_amd64.Debian_7.0.deb  mediainfo_0.7.71-1_amd64.Debian_7.0.deb
 
 If you are using RedHat/CentOS/Fedora like distribution:
 
@@ -104,8 +104,8 @@ In this sample I used RedHat 7 x64.
      # yum install ffmpeg mediainfo
      # wget http://mediaarea.net/download/binary/mediainfo/0.7.71/mediainfo-0.7.71-1.x86_64.RHEL_7.rpm
      # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.71/libmediainfo0-0.7.71-1.x86_64.RHEL_7.rpm
-     # wget http://mediaarea.net/download/binary/libzen0/0.4.29/libzen0-0.4.29-1.x86_64.RHEL_7.rpm
-     # rpm -hiv libzen0-0.4.29-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.71-1.x86_64.RHEL_7.rpm mediainfo-0.7.71-1.x86_64.RHEL_7.rpm
+     # wget http://mediaarea.net/download/binary/libzen0/0.4.30/libzen0-0.4.30-1.x86_64.RHEL_7.rpm
+     # rpm -hiv libzen0-0.4.30-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.71-1.x86_64.RHEL_7.rpm mediainfo-0.7.71-1.x86_64.RHEL_7.rpm
 
 If you are using Windows x64:
 
