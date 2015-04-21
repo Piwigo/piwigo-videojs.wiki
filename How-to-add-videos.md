@@ -85,35 +85,35 @@ For linux system, you can safely replace [FFmpeg](http://www.ffmpeg.org/) by [Av
 
 Be sure to download the correct version according to your distribution and your architecture.
 
-Do not use MediaInfo v0.7.72 due to [important XML output is broken](https://sourceforge.net/p/mediainfo/bugs/886/), Use a lower version eg: v0.7.71 until a new version is release.
+Do not use MediaInfo v0.7.72 due to [important XML output is broken](https://sourceforge.net/p/mediainfo/bugs/886/), Use a lower or higher version eg: v0.7.71 or v0.7.73.
 
 If you are using Debian/Ubuntu like distribution:
 
-In this sample I used Debian 7 x64.
+In this sample I used Debian 7 (Wheezy) x64 (amd64).
 
      # apt-get install ffmpeg mediainfo
-     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.71/libmediainfo0_0.7.71-1_amd64.Debian_7.0.deb
-     # wget http://mediaarea.net/download/binary/mediainfo/0.7.71/mediainfo_0.7.71-1_amd64.Debian_7.0.deb
-     # wget http://mediaarea.net/download/binary/libzen0/0.4.30/libzen0_0.4.30-1_amd64.Debian_7.0.deb
-     # dpkg -i libzen0_0.4.30-1_amd64.Debian_7.0.deb libmediainfo0_0.7.71-1_amd64.Debian_7.0.deb  mediainfo_0.7.71-1_amd64.Debian_7.0.deb
+     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.73/libmediainfo0_0.7.73-1_amd64.Debian_7.0.deb
+     # wget http://mediaarea.net/download/binary/mediainfo/0.7.73/mediainfo_0.7.73-1_amd64.Debian_7.0.deb
+     # wget http://mediaarea.net/download/binary/libzen0/0.4.31/libzen0_0.4.31-1_amd64.Debian_7.0.deb
+     # dpkg -i libzen0_0.4.31-1_amd64.Debian_7.0.deb libmediainfo0_0.7.73-1_amd64.Debian_7.0.deb  mediainfo_0.7.73-1_amd64.Debian_7.0.deb
 
 If you are using RedHat/CentOS/Fedora like distribution:
 
-In this sample I used RedHat 7 x64.
+In this sample I used RedHat 7 x64 (amd64).
 
      # yum install ffmpeg mediainfo
-     # wget http://mediaarea.net/download/binary/mediainfo/0.7.71/mediainfo-0.7.71-1.x86_64.RHEL_7.rpm
-     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.71/libmediainfo0-0.7.71-1.x86_64.RHEL_7.rpm
-     # wget http://mediaarea.net/download/binary/libzen0/0.4.30/libzen0-0.4.30-1.x86_64.RHEL_7.rpm
-     # rpm -hiv libzen0-0.4.30-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.71-1.x86_64.RHEL_7.rpm mediainfo-0.7.71-1.x86_64.RHEL_7.rpm
+     # wget http://mediaarea.net/download/binary/mediainfo/0.7.73/mediainfo-0.7.73-1.x86_64.RHEL_7.rpm
+     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.73/libmediainfo0-0.7.73-1.x86_64.RHEL_7.rpm
+     # wget http://mediaarea.net/download/binary/libzen0/0.4.31/libzen0-0.4.31-1.x86_64.RHEL_7.rpm
+     # rpm -hiv libzen0-0.4.31-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.73-1.x86_64.RHEL_7.rpm mediainfo-0.7.73-1.x86_64.RHEL_7.rpm
 
 If you are using Windows x64:
 
-     # http://mediaarea.net/download/binary/mediainfo/0.7.71/MediaInfo_CLI_0.7.71_Windows_x64.zip
+     # http://mediaarea.net/download/binary/mediainfo/0.7.73/MediaInfo_CLI_0.7.73_Windows_x64.zip
 
 If you are using Windows i386/x32:
 
-     # http://mediaarea.net/download/binary/mediainfo/0.7.72/MediaInfo_CLI_0.7.72_Windows_i386.zip
+     # http://mediaarea.net/download/binary/mediainfo/0.7.73/MediaInfo_CLI_0.7.73_Windows_i386.zip
 
 
 If MediaInfo and FFmpeg are not in the environment path. You must set the full path (to the exe files and quote for windows) in program dependencies.
