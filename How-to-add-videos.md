@@ -183,6 +183,7 @@ Check if your browser [supports HTML5 video](http://www.videojs.com/html5-video-
 The main differences between devices is the supported resolution and [H.264 profile](http://en.wikipedia.org/wiki/H.264/MPEG-4_AVC#Profiles). The higher profiles (Main and High) will result in better quality at a certain file size, but they’re harder to decode, meaning older devices can’t support them. Baseline is the most basic, but it’s supported by the most devices.
 
 At the very least, you will need a .mp4 file with H.264 + AAC (or MP3). H.264 is supported natively by the most browsers, and can be played using a flash fallback in browsers where it isn’t. The H.264 High Profile produces the highest quality, but Baseline has the most support, particularly among mobile devices (more on this later).
+``AAC passthrough`` is not supported yet.
 
 This video format details is play by all browser natively in HTML5:
 ```
@@ -207,6 +208,7 @@ Another sample command to transcode from iPhone in a supported video format prof
 # exiftool −overwrite_original_in_place -r -tagsFromFile iphone.mov "-gps:*" newmovie.mp4
 # mp4file --optimize newmovie.mp4
 ```
+
 
 ### Issue playing MP4
 
