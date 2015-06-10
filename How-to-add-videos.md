@@ -75,7 +75,7 @@ Those software are used to generate the poster (via ffmpeg) and the thumbnails (
 
 #### Yes I'm root
 #####  External tools
-MediaInfo and FFmpeg are external program of PWG and of the plugin.
+MediaInfo and FFmpeg/Avcon are external program of PWG and of the plugin.
 
 You don't need those external tools to play the video.
 
@@ -91,11 +91,15 @@ If you are using Debian/Ubuntu like distribution:
 
 In this sample I used Debian 7 (Wheezy) x64 (amd64).
 
-     # apt-get install ffmpeg mediainfo
-     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.73/libmediainfo0_0.7.73-1_amd64.Debian_7.0.deb
-     # wget http://mediaarea.net/download/binary/mediainfo/0.7.73/mediainfo_0.7.73-1_amd64.Debian_7.0.deb
+     # apt-get install ffmpeg
+     # wget http://mediaarea.net/download/binary/mediainfo/0.7.74/mediainfo_0.7.74-1_amd64.Debian_7.0.deb
+     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.74/libmediainfo0_0.7.74-1_amd64.Debian_7.0.deb
      # wget http://mediaarea.net/download/binary/libzen0/0.4.31/libzen0_0.4.31-1_amd64.Debian_7.0.deb
-     # dpkg -i libzen0_0.4.31-1_amd64.Debian_7.0.deb libmediainfo0_0.7.73-1_amd64.Debian_7.0.deb  mediainfo_0.7.73-1_amd64.Debian_7.0.deb
+     # dpkg -i libzen0_0.4.31-1_amd64.Debian_7.0.deb libmediainfo0_0.7.74-1_amd64.Debian_7.0.deb  mediainfo_0.7.74-1_amd64.Debian_7.0.deb
+
+In this sample I used Debian 8 (Jessie) x64 (amd64).
+
+     # apt-get install  libav-tools mediainfo
 
 If you are using RedHat/CentOS/Fedora like distribution:
 
