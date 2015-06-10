@@ -99,25 +99,25 @@ In this sample I used Debian 7 (Wheezy) x64 (amd64).
 
 In this sample I used Debian 8 (Jessie) x64 (amd64).
 
-     # apt-get install  libav-tools mediainfo
+     # apt-get install libav-tools mediainfo
 
 If you are using RedHat/CentOS/Fedora like distribution:
 
 In this sample I used RedHat 7 x64 (amd64).
 
      # yum install ffmpeg mediainfo
-     # wget http://mediaarea.net/download/binary/mediainfo/0.7.73/mediainfo-0.7.73-1.x86_64.RHEL_7.rpm
-     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.73/libmediainfo0-0.7.73-1.x86_64.RHEL_7.rpm
+     # wget http://mediaarea.net/download/binary/mediainfo/0.7.74/mediainfo-0.7.74-1.x86_64.RHEL_7.rpm
+     # wget http://mediaarea.net/download/binary/libmediainfo0/0.7.74/libmediainfo0-0.7.74-1.x86_64.RHEL_7.rpm
      # wget http://mediaarea.net/download/binary/libzen0/0.4.31/libzen0-0.4.31-1.x86_64.RHEL_7.rpm
-     # rpm -hiv libzen0-0.4.31-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.73-1.x86_64.RHEL_7.rpm mediainfo-0.7.73-1.x86_64.RHEL_7.rpm
+     # rpm -hiv libzen0-0.4.31-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.74-1.x86_64.RHEL_7.rpm mediainfo-0.7.73-1.x86_64.RHEL_7.rpm
 
 If you are using Windows x64:
 
-     # http://mediaarea.net/download/binary/mediainfo/0.7.73/MediaInfo_CLI_0.7.73_Windows_x64.zip
+     # http://mediaarea.net/download/binary/mediainfo/0.7.74/MediaInfo_CLI_0.7.74_Windows_x64.zip
 
 If you are using Windows i386/x32:
 
-     # http://mediaarea.net/download/binary/mediainfo/0.7.73/MediaInfo_CLI_0.7.73_Windows_i386.zip
+     # http://mediaarea.net/download/binary/mediainfo/0.7.74/MediaInfo_CLI_0.7.74_Windows_i386.zip
 
 
 If MediaInfo and FFmpeg are not in the environment path. You must set the full path (to the exe files and quote for windows) in program dependencies.
