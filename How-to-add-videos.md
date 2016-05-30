@@ -87,7 +87,7 @@ Be sure to download the correct version according to your distribution and your 
 
 Do not use MediaInfo v0.7.72 due to [important XML output is broken](https://sourceforge.net/p/mediainfo/bugs/886/), Use a lower or higher version eg: v0.7.71 or v0.7.73.
 
-If you are using Debian/Ubuntu like distribution:
+###### If you are using Debian/Ubuntu like distribution:
 
 In this sample I used Debian 7 (Wheezy) x64 (amd64).
 
@@ -101,7 +101,7 @@ In this sample I used Debian 8 (Jessie) x64 (amd64).
 
      # apt-get install libav-tools mediainfo
 
-If you are using RedHat/CentOS/Fedora like distribution:
+###### If you are using RedHat/CentOS/Fedora like distribution:
 
 In this sample I used RedHat 7 x64 (amd64).
 
@@ -111,11 +111,19 @@ In this sample I used RedHat 7 x64 (amd64).
      # wget http://mediaarea.net/download/binary/libzen0/0.4.31/libzen0-0.4.31-1.x86_64.RHEL_7.rpm
      # rpm -hiv libzen0-0.4.31-1.x86_64.RHEL_7.rpm libmediainfo0-0.7.74-1.x86_64.RHEL_7.rpm mediainfo-0.7.73-1.x86_64.RHEL_7.rpm
 
+###### Windows
+
+http://builds.libav.org/windows/release-gpl/
+
+For MediaInfo only the CLI is needed.
+
 If you are using Windows x64:
+     # https://mediaarea.net/en/MediaInfo/Download/Windows
 
      # http://mediaarea.net/download/binary/mediainfo/0.7.74/MediaInfo_CLI_0.7.74_Windows_x64.zip
 
 If you are using Windows i386/x32:
+     # https://mediaarea.net/en/MediaInfo/Download/Windows
 
      # http://mediaarea.net/download/binary/mediainfo/0.7.74/MediaInfo_CLI_0.7.74_Windows_i386.zip
 
