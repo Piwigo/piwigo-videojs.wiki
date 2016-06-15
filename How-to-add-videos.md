@@ -87,6 +87,8 @@ Be sure to download the correct version according to your distribution and your 
 
 Do not use MediaInfo v0.7.72 due to [important XML output is broken](https://sourceforge.net/p/mediainfo/bugs/886/), Use a lower or higher version eg: v0.7.71 or v0.7.73.
 
+Do not use MediaInfo v0.7.83 to v0.7.86 due to [XML output change](https://sourceforge.net/p/mediainfo/bugs/1002/), Use a lower or higher version eg: v0.7.79 or v0.7.87.
+
 ###### If you are using Debian/Ubuntu like distribution:
 
 In this sample I used Debian 7 (Wheezy) x64 (amd64).
