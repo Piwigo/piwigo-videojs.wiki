@@ -94,8 +94,8 @@ If you're using bash, you could invoke mediainfo this way using:
 ```
 LD_LIBRARY_PATH=.:$LD_LIBRARY_PATH  usr/bin/mediainfo
 ```
-If it works on shell, then you can modify the 'piwigo-videojs/include/mediainfo.php' file.
-https://github.com/xbgmsharp/piwigo-videojs/blob/master/include/mediainfo.php#L30
+If it works on shell, then you can modify the 'piwigo-videojs/include/admin/admin_photo.php' file.
+https://github.com/xbgmsharp/piwigo-videojs/blob/master/admin/admin_photo.php#L64
 
 Regarding ffmpeg has way more dependency so not sure it is worth it.
 ```
