@@ -66,6 +66,16 @@ The upper case EXIF metadata items are photos related and the lower case (starti
 
 [This sample display all available metadata](https://github.com/xbgmsharp/piwigo-videojs/wiki#display-video-metadata). You can removed any of those if don't want to expose them.
 
+### Custom binary path
+We try to gather metadata for a video we use ffprobe or Exiftool or MediaInfo. If "mediainfo" is not visible by the web user, you can define the full path of the directory where "mediainfo" executable is.
+Custom binary path now need to set manually into the local config file `local/config/config.inc.php`.
+```
+$conf['vjs_mediainfo_dir'] = '';
+$conf['vjs_exiftool_dir'] = '';
+$conf['vjs_ffprobe_dir'] = '';
+$conf['ffmpeg_dir'] = '';
+```
+
 ## Step 2 Install
 Now, do you have root access to your system?
 
