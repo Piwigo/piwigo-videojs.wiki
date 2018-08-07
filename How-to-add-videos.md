@@ -140,7 +140,14 @@ If you are using Windows i386/x32:
      # http://mediaarea.net/download/binary/mediainfo/0.7.74/MediaInfo_CLI_0.7.74_Windows_i386.zip
 
 
-If MediaInfo and FFmpeg are not in the environment path. You must set the full path (to the exe files and quote for windows) in program dependencies.
+If MediaInfo and FFmpeg are not in the environment path. We try to gather metadata for a video we use ffprobe or Exiftool or MediaInfo. If "mediainfo" is not visible by the web user, you can define the full path of the directory where "mediainfo" executable is.
+Custom binary path now need to set manually into the local config file `local/config/config.inc.php`.
+```
+$conf['vjs_mediainfo_dir'] = '';
+$conf['vjs_exiftool_dir'] = '';
+$conf['vjs_ffprobe_dir'] = '';
+$conf['ffmpeg_dir'] = '';
+```
 
 Depending on the input/output format used FFmpeg might [required additional library](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize#requirement) please refer to the wiki documentation.
 
