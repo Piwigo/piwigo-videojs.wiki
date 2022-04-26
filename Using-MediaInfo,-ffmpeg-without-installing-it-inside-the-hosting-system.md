@@ -1,4 +1,4 @@
-##  Using MediaInfo, ffmpeg without installing it inside the hosting system
+#  Using MediaInfo, ffmpeg without installing it inside the hosting system
 
 VideoJS in the automatic mode require FFMPEG and MediaInfo to be install.
 The reason is simple, there is no PHP library to manipulate H264 video file.
@@ -24,6 +24,8 @@ I assume you have a x86_64 system. You can check by running the uname command
 # uname -a
 Linux debian-dev 3.2.0-4-amd64 #1 SMP Debian 3.2.51-1 x86_64 GNU/Linux
 ```
+
+## How to "install" mediainfo:
 
 I created zip by extracting the rpm from the CentOS6 version of MediaInfo and uploaded in the GitHub Wiki.
 https://github.com/xbgmsharp/piwigo-videojs/wiki/mediainfo-0.7.67.zip
@@ -97,7 +99,11 @@ LD_LIBRARY_PATH=.:$LD_LIBRARY_PATH  usr/bin/mediainfo
 If it works on shell, then you can modify the '(piwigo-installation-directory)/plugins/piwigo-videojs/admin/admin_photo.php' file.
 https://github.com/xbgmsharp/piwigo-videojs/blob/master/admin/admin_photo.php#L64
 
-Regarding ffmpeg has way more dependency so not sure it is worth it.
+## How to get ffmpeg running:
+Note: In order to generate posters/thumbnails, it is actually ffmpeg which is required. If you do not have mediainfo running, that is fine, it is not really needed for generating the thumbnails of the videos.
+
+### If your hosting provider will let you install it, you can do it like this:
+
 ```
 # ldd /usr/bin/ffmpeg | wc -l
 77
@@ -116,3 +122,55 @@ Warning: system() has been disabled for security reasons in .../piwigo/plugins/p
 Then you have no other choice to do a manual sync.
 This mean you need to create the poster yourself and upload then in the pwg_representative of the album.
 Then do a PWG sync and you will be able to play your video.
+
+### If your hosting provider will not let you install ffmpeg
+In that case, you can use a "static build" as a workaround. Download a static build from here:
+https://johnvansickle.com/ffmpeg/
+
+1. Copy the tar file to your file system on the hosting server.
+1. Extract it. You may have to extract it twice to get the folder structure.
+1. Note the path where the executable is. For example in my system it looks like this:
+
+`
+/home/my_name/app/ffmpeg/ffmpeg-5.0-amd64-static/ffmpeg
+`
+
+(note that you do need the executable at the end)
+
+You will need to enter this in two places:
+1. in the admin_photo.php file mentioned above
+1. In the configuration page of the plugin
+That is needed in case you want to run it manually.
+
+### How to test run ffmpeg:
+
+You can test ffmpeg manually on a terminal session. This is an example, your own paths need to be used instead of my paths:
+
+`
+/home/username/app/ffmpeg/ffmpeg-5.0-amd64-static/ffmpeg -ss 4 -i "/home/username/public_html/piwigo/upload/2022/03/23/video1.m4v" -vcodec mjpeg -vframes 1 -an -f rawvideo -y "/home/username/public_html/piwigo/upload/2022/03/23/pwg_representative/video1.jpg"
+`
+
+# Troubleshooting tips:
+If you are getting this error message...
+
+`
+Failed to configure output pad on auto_scale_0
+`
+
+...add this to the end of your ffmpeg command line
+
+`
+ -threads 1
+`
+
+For example:
+
+`
+/home/username/app/ffmpeg/ffmpeg-5.0-amd64-static/ffmpeg -threads 1 -ss 4 -i "/home/username/public_html/piwigo/upload/2022/03/23/video1.m4v" -vcodec mjpeg -vframes 1 -an -f rawvideo -y "/home/username/public_html/piwigo/upload/2022/03/23/pwg_representative/video1.jpg"
+`
+
+
+
+Good luck!
+
+
