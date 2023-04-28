@@ -94,7 +94,7 @@ You need after to ensure have all dependencies using the ldd command.
 
 If you're using bash, you could invoke mediainfo this way using:
 ```
-LD_LIBRARY_PATH=.:$LD_LIBRARY_PATH  usr/bin/mediainfo
+LD_LIBRARY_PATH="/$HOME/usr/lib64:$LD_LIBRARY_PATH"  usr/bin/mediainfo
 ```
 If it works on shell, then you can modify the '(piwigo-installation-directory)/plugins/piwigo-videojs/admin/admin_photo.php' file.
 https://github.com/xbgmsharp/piwigo-videojs/blob/master/admin/admin_photo.php#L64
