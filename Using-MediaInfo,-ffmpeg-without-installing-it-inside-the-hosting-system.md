@@ -12,7 +12,7 @@ If so install the program as describe in the [wiki](https://github.com/xbgmsharp
 
 If not, Which distribution?
 
-Debian/CentOs, eg: lsb_realease -a
+Debian/CentOs, eg: lsb_release -a
 
 Which architecture?
 32/64, eg: uname -a
