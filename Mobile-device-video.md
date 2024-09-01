@@ -1,14 +1,13 @@
 ### Mobile device video
 Mobile video are encode in h.264, at least for iOS and Android.
 
-#### iOS video
-iOS generate video with file extension '.mov' but if you rename to '.mp4', it just works.
-No transcoding is need.
+#### iOS videos
+iOS devices record [HEVC](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding) or [H.264](https://en.wikipedia.org/wiki/H.264/MPEG-4_AVC) movies and store them in the [MOV QuickTime file format](https://en.wikipedia.org/wiki/QuickTime_File_Format) which is different than the [MP4 file format](https://en.wikipedia.org/wiki/MP4_file_format). The Piwigo iOS app therefore converts movies to the MP4 format before uploading them to Piwigo servers.
 
-By default video include GPS metadata and rotation metadata.
+By default videos include GPS metadata and rotation metadata.
 
-#### Android video
-The file are in '.mp4' by default. No transcoding is need.
+#### Android videos
+The files are in MP4 format by default. No transcoding is need.
 
-Video never include the GPS metadata but does include rotation metadata.
+Videos never include the GPS metadata but do include rotation metadata.
 
