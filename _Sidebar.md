@@ -1,3 +1,5 @@
+* [How to install the plugin](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin)
+
 * [How to add videos](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos)
   * [Step 1 Configure](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos#step-1-configure)
     * [Add video support](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos#add-video-support)
