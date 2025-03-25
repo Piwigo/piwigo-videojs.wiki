@@ -113,9 +113,6 @@ It will displays the watermark over the video as per the screenshot section.
 ### Sample output
 ![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
 
-### Sample output with videojs-zoomrotate
-![Sample output with videojs-zoomrotate](https://github.com/xbgmsharp/piwigo-videojs/wiki/zoomrotate.png)
-
 ### Sample output with videojs-thumbnails
 ![Sample output with videojs-thumbnails](https://github.com/xbgmsharp/piwigo-videojs/wiki/thumbnail.png)
 
