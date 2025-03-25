@@ -75,6 +75,8 @@
       'WhiteBalance',
     );
 ```
+The above list is complete. Tag names in lower case are stored in the Piwigo database with image data and those in upper case are stored in a table belonging to the plugin. You can remove from the above list the tag names of the metadata you are not interested in.
+
 ### Requirements
 VideoJS requires `MediaInfo` or `ffprobe` or `Exiftool` to retrieve metadata, and `ffmpeg` to produce posters i.e. thumbnails:
 * If you can compile `MediaInfo` on your server, download the source code from the [MediaInfo website](https://mediaarea.net/en/MediaInfo/Download). Add the necessary libraries if needed and compile it. Then, enter the path to the `MediaInfo` directory as shown below so that the plugin knows how to call it.
