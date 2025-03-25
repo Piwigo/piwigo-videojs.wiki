@@ -17,7 +17,7 @@ After installation, you must [configure](https://github.com/Piwigo/piwigo-videoj
 * The Sync tab allows to extract metadata when `ExifTool`, `FFmpeg` or `MediaInfo`are available. If `FFmpeg` is installed, you can also create posters and thumbnails automatically. If not, an option allows to adopt posters uploaded manually.
 
 ## Piwigo Integration
-* The plugin adds **VideoJS** and **Rotate** tabs to the Photo Properties page: 
+* The plugin adds **VideoJS** and **Rotate** tabs to the **Photo Properties** page: 
     * **VideoJS** allows to extract metadata and create a poster according to the plugin settings. It also provides a command for deleting the VideoJS thumbnails and additional video sources.
     * **Rotate** allows to set the `rotate` metadata so that Piwigo knows how to orient the video. This is useful for videos that do not include an orientation metadata and which are displayed with a VideoJS player in conjonction with the videojs-zoomrotate plugin. The video and its poster remain untouched. Only the orientation parameter stored in the database is updated.
 * 
