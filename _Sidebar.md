@@ -1,6 +1,7 @@
 * [How to install the plugin](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin)
   * [Installation](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#installation)
   * [requirements](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#requirements)
+  * [Upload video posters manually](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#upload-video-posters-manually)
 * [Mobile device video](https://github.com/xbgmsharp/piwigo-videojs/wiki/Mobile-device-video)
 * [Features](https://github.com/xbgmsharp/piwigo-videojs/wiki#features)
   * [Configuration tab](https://github.com/xbgmsharp/piwigo-videojs/wiki/Configuration)
