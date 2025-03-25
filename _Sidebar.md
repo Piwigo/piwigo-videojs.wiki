@@ -1,12 +1,5 @@
 * [How to install the plugin](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin)
 
-* [How to add videos](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos)
-  * [Step 2 Install](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos#step-2-install)
-    * [Yes I'm root](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos#yes-im-root)
-    * [No I'm not root](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos#no-im-not-root)
-  * [Step 3 Troubleshoot](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos#step-3-troubleshoot)
-    * [requirement](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos#requirement)
-    * [issue](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos#issue-content-you-know)
 * [Mobile device video](https://github.com/xbgmsharp/piwigo-videojs/wiki/Mobile-device-video)
 * [Features](https://github.com/xbgmsharp/piwigo-videojs/wiki#features)
   * [Configuration tab](https://github.com/xbgmsharp/piwigo-videojs/wiki/Configuration)
