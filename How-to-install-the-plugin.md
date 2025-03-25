@@ -112,3 +112,81 @@ If you encounter difficulties, for example to determine the full paths, add the 
     $conf['log_level'] = 'DEBUG';
     $conf['show_php_errors'] = E_ERROR;
     $conf['show_php_errors_on_frontend'] = true;
+
+### Upload video posters manually
+If you cannot install `ExifTool`, `FFmpeg`  or `MediaInfo`, you must upload video posters manually to the appropriate ``pwg_representative`` folders created inside your virtual or normal albums as shown below:
+
+    galleries
+    └── Video Album
+        ├── video1.mp4
+        ├── video2.ogv
+        ├── video3.webm
+        └── pwg_representative
+            ├── video1.jpg         -- Poster of Video1
+            ├── video1.webm        -- Multiple source of Video1
+            ├── video2.png         -- Poster of Video2
+            ├── video2.mp4         -- Multiple source of Video2
+            ├── video3.png         -- Poster of Video3
+            └── video3.vtt         -- WEBVTT of Video3
+
+    piwigo
+    └── upload
+        └── 2025
+            └── 03
+                └── 25
+                    ├── video1.mp4
+                    ├── video2.ogv
+                    ├── video3.webm
+                    └── pwg_representative
+                        ├── video1.jpg         -- Poster of Video1
+                        ├── video1.webm        -- Multiple source of Video1
+                        ├── video2.png         -- Poster of Video2
+                        ├── video2.mp4         -- Multiple source of Video2
+                        ├── video3.png         -- Poster of Video3
+                        └── video3.vtt         -- WEBVTT of Video3
+
+You create the folder ``pwg_representative`` in the folder containing the videos and upload the posters in it. Then, from the Sync tab of the plugin interface, you launch a sync with the option "Adopt existing posters" enabled.
+
+### Troubleshooting
+
+#### Storage
+* The videos must be encoded in a supported format (mp4, m4v, mpg, ogg, ogv, webm, webmv)
+* The filenames must not contain spaces nor special characters (unless you have configure it).
+* Multiple video sources must be stored in the `pwg_representative` folder.
+* Multiple video sources must have the same name as of the main video.
+* The poster must have the same size (width and height) as of the video.
+* The poster must have the same name (filename wo extension) of the video.
+* The poster must be stored in the `pwg_representative` folder.
+* The poster must be a valid ``.jpg`` or ``.png`` file.
+* The subtitles (WEBVTT) must be a valid ``.vtt`` file.
+
+#### Playback issues
+* Native Browser: check that the video is [compatible with your browser](https://caniuse.com/?search=video).
+* VideoJS player: check that your browser [supports HTML5 video](http://www.videojs.com/html5-video-support/).
+
+If necessary, convert your video with any software you wish. I recommend [HandBrake](http://handbrake.fr/) as it allows converting videos from nearly any format to a selection of modern, widely supported codecs.
+
+* Your HTTP server might not be delivering the content with the correct MIME type. Verify that your server returns the correct [MIME type](http://en.wikipedia.org/wiki/Internet_media_type#Type_video), for example by using the following command or using the Web Console of your browser:
+
+```
+    $ wget -Sv -O /dev/null http://localhost/piwigo/galleries/videos/video1.ogv
+    --2013-07-01 11:13:17--  http://localhost/piwigo/galleries/videos/video1.ogv
+    Resolving localhost (localhost)... 127.0.0.1
+    Connecting to localhost (localhost)|127.0.0.1|:80... connected.
+    HTTP request sent, awaiting response...
+    HTTP/1.1 200 OK
+    ...
+    Content-Type: video/ogg
+    Length: 438268 (428K) [video/ogg]
+    Saving to: ‘/dev/null’
+```
+You may also add the below lines in your .htaccess file (in Piwigo root directory) to send the correct mime-types to the browsers:
+```
+    AddType video/ogg .ogv
+    AddType video/mp4 .mp4
+    AddType video/webm .webm
+```
+* Some web hosts, in trying to save bandwidth, gzip everything by default, including video files! This may prevent web browsers to play videos. You can switch off gzip in your .htaccess file by adding this line:
+```
+    SetEnvIfNoCase Request_URI \.(og[gv]|mp4|m4v|webm)$ no-gzip dont-vary
+```
