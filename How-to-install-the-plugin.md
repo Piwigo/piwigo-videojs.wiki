@@ -78,7 +78,7 @@
 The above list is complete. Tag names in lower case are stored in the Piwigo database with image data and those in upper case are stored in a table belonging to the plugin. You can remove from the above list the tag names of the metadata you are not interested in.
 
 ### Requirements
-VideoJS requires `MediaInfo` or `ffprobe` or `Exiftool` to retrieve metadata, and `ffmpeg` to produce posters i.e. thumbnails:
+VideoJS requires `MediaInfo` or `ffprobe` or `Exiftool` to retrieve metadata, and `ffmpeg` to produce posters and thumbnails:
 * If you can compile `MediaInfo` on your server, download the source code from the [MediaInfo website](https://mediaarea.net/en/MediaInfo/Download). Add the necessary libraries if needed and compile it. Then, enter the path to the `MediaInfo` directory as shown below so that the plugin knows how to call it.
 * If you cannot compile software on your server for some reason, `ExifTool` is the solution because it is a platform-independent Perl library delivered with a command-line application. Download the [ExifTool version](https://exiftool.org) corresponding to your server and make it executable. Then, enter the path to the `ExifTool` directory as shown below so that the plugin knows how to call it.
 * `ffmpeg` and `ffprobe` binaries (executables) can be downloaded from [FFbinaries](https://ffbinaries.com/downloads) for most platforms. So in most cases, it is not necessary to compile the [FFmpeg](https://ffmpeg.org/download.html) source code. Once it is installed and made executable, enter the path to the `FFmpeg` directory as shown below so that the plugin knows how to call it.
