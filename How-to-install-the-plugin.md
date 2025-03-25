@@ -75,7 +75,7 @@
       'WhiteBalance',
     );
 ```
-The above list is complete. Tag names in lower case are stored in the Piwigo database with image data and those in upper case are stored in a table belonging to the plugin. You can remove from the above list the tag names of the metadata you are not interested in.
+The above list is complete. Tag names in lower case are stored in the Piwigo database with image data and those in upper case are stored in a table managed by the plugin. You can remove from the above list the tag names of the metadata you are not interested in.
 
 ### Requirements
 VideoJS requires `MediaInfo` or `ffprobe` or `Exiftool` to retrieve metadata, and `ffmpeg` to produce posters and thumbnails:
