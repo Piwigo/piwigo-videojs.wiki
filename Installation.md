@@ -1,4 +1,5 @@
-1. Installation:
+### Installation
+1. Add the plugin to your Piwigo:
  * Use the Piwigo built-in plugin manager (preferred)
  * or git clone and move to ``your-gallery/plugins/`` directory
  * or download from [http://piwigo.org/ext/extension_view.php?eid=831](https://piwigo.org/ext/index.php?eid=610) and move to ``your-gallery/plugins/`` directory
