@@ -3,7 +3,7 @@
   * [requirements](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#requirements)
   * [Upload video posters manually](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#upload-video-posters-manually)
 * [Videos recorded with iOS and Android devices](https://github.com/Piwigo/piwigo-videojs/wiki/Videos-recorded-with-iOS-and-Android-devices)
-* [Legacy](https://github.com/xbgmsharp/piwigo-videojs/wiki#features)
+* [Legacy](https://github.com/xbgmsharp/piwigo-videojs/legacy)
   * [Configuration tab](https://github.com/xbgmsharp/piwigo-videojs/wiki/Configuration)
   * [Synchronize tab](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize)
   * [Batch Manager](https://github.com/xbgmsharp/piwigo-videojs/wiki#batch-manager)
