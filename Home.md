@@ -9,7 +9,7 @@ With [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610), you can
 * display video metadata in the EXIF section,
 * customise the VideoJS video player
 
-## Installation and configuration
+## Installation & Configuration
 After installation, you must [configure](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#installation) your Piwigo with the LocalFiles Editor plugin and [install](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#requirements) `ExifTool`, `FFmpeg` or `MediaInfo` on your server to extract metadata and generate posters of a video. If `ExifTool`, `FFmpeg` or `MediaInfo` cannot be installed, we explain [here](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#upload-video-posters-manually) how to upload posters manually.
 
 ## Admin Menu
