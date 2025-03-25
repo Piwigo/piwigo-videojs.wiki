@@ -145,7 +145,7 @@ If you cannot install `ExifTool`, `FFmpeg`  or `MediaInfo`, you must upload vide
                         ├── video3.png         -- Poster of Video3
                         └── video3.vtt         -- WEBVTT of Video3
 
-You create the folder ``pwg_representative`` in the folder containing the videos and upload the posters in it. Then, from the Sync tab of the plugin interface, you launch a sync with the option "Adopt existing posters" enabled.
+You create the folder ``pwg_representative`` in the folder containing the videos and upload the posters in it. Then, from the Sync tab of the plugin interface, you launch a sync with the option "Adopt posters uploaded manually" enabled.
 
 ### Troubleshooting
 
