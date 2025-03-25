@@ -6,6 +6,6 @@
 * [Legacy](https://github.com/Piwigo/piwigo-videojs/wiki/Legacy)
   * [Configuration tab](https://github.com/xbgmsharp/piwigo-videojs/wiki/Configuration)
   * [Synchronize tab](https://github.com/xbgmsharp/piwigo-videojs/wiki/Synchronize)
-  * [Batch Manager](https://github.com/xbgmsharp/piwigo-videojs/wiki#batch-manager)
-  * [Photo Edit](https://github.com/xbgmsharp/piwigo-videojs/wiki#photo-edit)
+  * [Batch Manager](https://github.com/Piwigo/piwigo-videojs/wiki/Legacy#batch-manager)
+  * [Photo Edit](https://github.com/Piwigo/piwigo-videojs/wiki/Legacy#photo-edit)
   * [Extra VideoJS Plugin](https://github.com/xbgmsharp/piwigo-videojs/wiki/Configuration#videojs-plugin)
