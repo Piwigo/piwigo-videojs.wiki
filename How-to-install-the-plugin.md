@@ -1,10 +1,13 @@
-### Installation
+### Installation & Configuraion
 1. Add the plugin to your Piwigo:
  * Use the Piwigo built-in plugin manager (preferred)
  * or git clone and move to ``your-gallery/plugins/`` directory
  * or download from [http://piwigo.org/ext/extension_view.php?eid=831](https://piwigo.org/ext/index.php?eid=610) and move to ``your-gallery/plugins/`` directory
+
 2. Enable VideoJS from the Administration / Plugins section
+
 3. Install the [LocalFiles Editor](https://piwigo.org/ext/index.php?eid=144) plugin if it is not already installed
+
 4. Configure your server with the [LocalFiles Editor](https://piwigo.org/ext/extension_view.php?eid=144) extension so that it accepts video files with the text below. [It is highly recommended to not add the MOV format which is supported by only a very few web browsers](https://caniuse.com/?search=video%20format).
 ```
     /* File extensions — to allow video and other file types */
