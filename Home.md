@@ -12,8 +12,6 @@ With [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610), you can
 * display video metadata in the EXIF section,
 * customise the VideoJS video player
 
-## [[How to add videos]]
-
 ## Admin Menu
 [[Configuration]] Tab. Details the video player customize menu and integration with my other VideoJS plugin.
 
