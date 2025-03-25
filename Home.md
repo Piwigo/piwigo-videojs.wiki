@@ -29,5 +29,6 @@ Please check [VideoJS](http://www.videojs.com/) Documentation for additional inf
 You can help by translating the plugin in your language from the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_videojs) from Piwigo. Many thanks to the contributors.
 
 ## Support
-To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues)
+* Please look at the [forums](https://piwigo.org/forum/) if you encounter any issues.
+* To report bugs and suggest new features, please create a new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues).
 
