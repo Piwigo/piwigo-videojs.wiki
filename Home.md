@@ -1,6 +1,3 @@
-# piwigo-videojs
-
-## Overview
 This is the documentation of the plugin [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610).
 Feel free to edit it, any contributions are appreciated.
 
