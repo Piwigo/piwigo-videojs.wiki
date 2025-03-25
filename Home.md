@@ -22,57 +22,12 @@ After installation, you must [configure](https://github.com/Piwigo/piwigo-videoj
     * **Rotate** allows to set the `rotate` metadata so that Piwigo knows how to orient the video. This is useful for videos that do not include an orientation metadata and which are displayed with a VideoJS player in conjonction with the videojs-zoomrotate plugin. The video and its poster remain untouched. Only the orientation parameter stored in the database is updated.
 * The plugin also adds a **Video metadata and posters** action to the **Batch Manager** which permits to extract metadata when `ExifTool`, `FFmpeg` or `MediaInfo`are available and generate posters if `FFmpeg` is available or if posters have been uploaded manually.
 
-## Features
-
-### Display Video
-Sample output
-![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/screenshot.jpg)
-
-### Display Video Metadata
-Sample output
-
-![Sample output](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_Video_Metadata.png)
-
-### Batch Manager
-
-The plugin support the 'Batch Manager' feature from Piwigo. It works in 'global mode' as well as 'single mode'.
-It integrate the automatic synchronization of metadata and poster creation for videos.
-![Sample VideoJS Batch Manager](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_batch_manager.png)
-
-### Photo Edit
-
-The plugin support the 'Photo Edit' feature from Piwigo. It is split in 2 tabulations.
-
-The first tab call ``VideoJS`` display all (useful) metadata of the video as well as poster video source and thumbnail, etc related to the Piwigo integration.
-![Sample VideoJS photo edit](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_photo_edit.png)
-
-The second tab call ``Rotate`` allows to set the rotation parameter in the database.
-It appears only on video supported by the VideoJS plugin.
-It reads the value from the database. It is useful for video that does not include the rotation metadata.
-It is use in conjunction with the [videojs-rotatezoom plugin](https://github.com/xbgmsharp/piwigo-videojs/wiki/Configuration#videojs-zoomrotate).
-There is no action done on the video neither on poster.
-![Sample VideoJS photo edit rotate](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_photo_edit_rotate.png)
-
-## Customize the HTML5 video player
-
-The plugin allow to customize the HTML5 video player setting and skins.
-![Sample VideoJS Config](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_config.png)
-
-## Synchronization of metadata and poster creation for videos
-
-The plugin provide an automatic synchronization of metadata and poster creation for videos.
-![Sample VideoJS Sync](https://github.com/xbgmsharp/piwigo-videojs/wiki/PWG_sync.png)
-
 ## VideoJS Documentation
-
 Please check [VideoJS](http://www.videojs.com/) Documentation for additional information.
 
 ## Translation
-You can help by translating the plugin in your language. Thanks to the contributors.
-It is available via the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_videojs) from Piwigo
+You can help by translating the plugin in your language from the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_videojs) from Piwigo. Many thanks to the contributors.
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-videojs/issues)
-
-Help me improve the plugin, rate my [plugin](http://piwigo.org/ext/extension_view.php?eid=610), and if possible please send me a greeting message ;)
 
