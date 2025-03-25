@@ -13,7 +13,7 @@ With [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610), you can
 After installation, you must [configure](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#installation) your Piwigo with the LocalFiles Editor plugin and [install](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#requirements) `ExifTool`, `FFmpeg` or `MediaInfo` on your server to extract metadata and generate posters of a video. If `ExifTool`, `FFmpeg` or `MediaInfo` cannot be installed, we explain [here](https://github.com/Piwigo/piwigo-videojs/wiki/How-to-install-the-plugin#upload-video-posters-manually) how to upload posters manually.
 
 ## Plugin Interface
-- The Configuration tab provides options for choosing a player (Native Browser, VideoJS v7, VideoJS v6,…) and configuring it (auto-play, loop, volume, etc.).
+- The Configuration tab provides options for choosing a player (Native Browser, Video.js v7, Video.js v6,…) and configuring it (auto-play, loop, volume, etc.).
 - The Sync tab allows to extract metadata when `ExifTool`, `FFmpeg` or `MediaInfo`are available. If `FFmpeg` is installed, you can also create posters and thumbnails automatically. If not, an option allows to adopt posters uploaded manually.
 
 ## Features
