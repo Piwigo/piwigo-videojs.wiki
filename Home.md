@@ -1,19 +1,18 @@
 # piwigo-videojs
 
 ## Overview
-This place is mean to store the documentation of the plugin [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610).
-
+This is the documentation of the plugin [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610).
 Feel free to edit it, any contributions are appreciated.
 
-[piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) main goal is to provide an easy way to play video recorded on smart-phone.
+The [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) main goal was to provide an easy way to play videos. Today, it is essentially used to create thumbnails and extract metadata of videos so that they can be displayed properly in an album of a Piwigo.
 
-To do so [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has multiple feature:
-* Display your video using the only open source HTML5 video player [VideoJS](http://www.videojs.com/) on your web gallery [Piwigo](http://piwigo.org).
-* Display your video metadata as EXIF photo.
-* Integration with the PWG Batch Manager feature.
-* Integration with the PWG Photo Edit feature.
-* Customize the HTML5 video player VideoJS via settings panel.
-* Synchronization of metadata and poster creation for videos.
+[piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) has several features:
+* Playback video with the native player of a browser (recommended) or the open source HTML5 video player [VideoJS](http://www.videojs.com/) on your [Piwigo](http://piwigo.org).
+* Synchronisation of metadata and creation of a poster for a smooth integration into albums,
+* Display video metadata in the EXIF section,
+* Integration with the Piwigo Batch Manager feature,
+* Integration with the Piwigo Photo Edit feature,
+* Customisation of the VideoJS video player,
 * Extra VideoJS plugin.
 
 ## [[How to add videos]]
